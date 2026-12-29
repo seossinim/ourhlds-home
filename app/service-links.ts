@@ -1,1 +1,1 @@
-export const enterwaUrl = "https://enterwa.com/";
+export const enterwaUrl = "https://enterwa.vercel.app/";
