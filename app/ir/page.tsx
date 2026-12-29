@@ -7,8 +7,8 @@ export default function IRPage() {
   const youtubeId = "E5ID5dzMq_k";
   const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeId}`;
 
-  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=ea28b920";
-  const irDeckName = "OUR-HLDS-Public-IR.pdf";
+  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=7ec66f9c";
+  const irDeckName = "OUR-HLDS-IR-DECK-PRE-SERIES-A-2027.pdf";
 
   const cards = [
     [
@@ -51,7 +51,7 @@ export default function IRPage() {
 
   const downloadItems = [
     {
-      title: "OUR H.L.D.S 공개 IR 자료",
+      title: "OUR H.L.D.S 2027 IR 덱",
       desc: "Pre-Series A · 투자유치 목표 5억 원 · PDF 13쪽",
       href: irDeckFile,
       label: "PDF 다운로드",
@@ -108,7 +108,7 @@ export default function IRPage() {
                 download={irDeckName}
                 className="inline-flex items-center justify-center rounded-full bg-[#111] px-6 py-4 text-[14px] font-bold text-white transition hover:bg-[#12b76a]"
               >
-                IR PDF 다운로드
+                2027 IR PDF 다운로드
               </a>
               <a
                 href={youtubeUrl}
@@ -125,14 +125,14 @@ export default function IRPage() {
             href={irDeckFile}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="OUR H.L.D.S 공개 IR 자료 PDF 열기 (새 창)"
+            aria-label="OUR H.L.D.S 2027 Pre-Series A IR 덱 PDF 열기 (새 창)"
             className="block overflow-hidden rounded-xl shadow-[0_18px_52px_rgba(12,57,39,0.15)] focus-visible:outline-2 focus-visible:outline-offset-4"
           >
             <Image
-              src="/images/our-hlds-public-ir.jpg"
-              alt="OUR H.L.D.S 공개 IR 자료 표지. 프리시리즈 A 투자유치 목표 5억 원"
-              width={1440}
-              height={810}
+              src="/images/our-hlds-public-ir.jpg?v=2f990383"
+              alt="OUR H.L.D.S 2027 IR 덱 표지. AI 검색에서 시작하는 1인 가구의 일상"
+              width={1600}
+              height={900}
               className="h-auto w-full"
               unoptimized
             />
