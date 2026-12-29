@@ -1,3 +1,4 @@
+import { enterwaDevelopment } from "../development";
 import { enterwaUrl } from "../service-links";
 import Contour from "../components/contour";
 import { beridukNotices } from "../media";
@@ -17,6 +18,11 @@ export default function HistoryPage() {
       year: "2026",
       title: "자체 검색 엔진 구축과 AI 경영지원 체계 출범",
       items: [
+        `${enterwaDevelopment.applicationDate} ${enterwaDevelopment.application} · ${enterwaDevelopment.agency}`,
+        {
+          text: `${enterwaDevelopment.period} 연예Wa닷컴 웹사이트 개편 · 핵심 개발 ${enterwaDevelopment.days}일`,
+          href: enterwaUrl,
+        },
         { text: "12월 29일 베리덕 자체 검색 엔진·검색 알고리즘 구축 및 웹마스터센터 정식 오픈", notice: beridukNotices.search },
         { text: "12월 21일 베리덕 신규 서비스 13종 출시 및 음성검색 개선", notice: beridukNotices.portal },
         "12월 14일 AI C-Level 경영체계 공식 대외 발표",
@@ -24,7 +30,6 @@ export default function HistoryPage() {
         "12월 11일 AI 경영진 JARVIS · FRIDAY · EDITH 선임",
         "12월 11일 BERIDUK 4.0 · HOLOALDA 2.0 프로그램 저작권 등록 신청·접수 완료",
         "12월 1일 1인 가구 익명 소통 플랫폼 홀로알다 2.0 정식 출시",
-        { text: "12월 연예Wa닷컴 웹사이트 개편", href: enterwaUrl },
         { text: "11월 29일 베리덕 AI 카메라 검색·나의 보관함 도입 및 쇼핑·동영상·쇼츠 개편", notice: beridukNotices.discovery },
         "10월 차세대 AI 검색 종합 포털 베리덕 4.0 정식 출시",
         "코리아스타트업포럼 10주년 제주 행사 참여",

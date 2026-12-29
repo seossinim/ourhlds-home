@@ -937,7 +937,7 @@ svg {
 }
 .tech-dashboard {
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
   gap: 35px;
   border: 1px solid #b7d6be36;
   border-radius: 18px;
@@ -948,8 +948,7 @@ svg {
   border-right: 1px solid #aac6af33;
   padding: 10px 26px 12px 0;
 }
-.tech-total > span,
-.tech-metrics p {
+.tech-total > span {
   font:
     650 11px/1.5 var(--font-en),
     var(--font-ko);
@@ -976,8 +975,7 @@ svg {
   margin-left: 7px;
   font-family: var(--font-ko);
 }
-.tech-total p,
-.tech-metrics span {
+.tech-total p {
   font-size: 14px;
   color: #cedbce;
 }
@@ -989,10 +987,27 @@ svg {
 }
 .tech-metrics {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1.6vw, 26px);
+}
+.tech-metrics p {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #d8e6dc;
+  font-size: clamp(13px, 1.05vw, 16px);
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+.tech-metrics i {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
 }
 .tech-metrics strong {
+  margin-top: 10px;
   font-size: clamp(55px, 6.4vw, 84px);
   color: #eef5ef;
 }
@@ -1004,34 +1019,22 @@ svg {
   border-radius: 100px;
   overflow: hidden;
 }
-.tech-bar span:first-child {
-  background: #e3a2a8;
-  flex: 8;
+.tech-filing {
+  display: grid;
+  gap: 10px;
+  margin: 4px 0;
+  line-height: 1.55;
 }
-.tech-bar span:last-child {
-  background: #b1b5ec;
-  flex: 37;
+.tech-filing dt {
+  color: #acd9b8;
+  font-size: 12px;
+  font-weight: 600;
 }
-.tech-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  color: #c7d6cc;
-  font: 600 10px var(--font-en);
-}
-.tech-legend span {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.tech-legend i {
-  height: 8px;
-  width: 8px;
-  border-radius: 50%;
-  background: #e3a2a8;
-}
-.tech-legend span + span i {
-  background: #b1b5ec;
+.tech-filing dd {
+  margin-top: 2px;
+  color: #e5f1e6;
+  font-size: 14px;
+  text-wrap: pretty;
 }
 .tech-note {
   font-size: 12px;
@@ -2184,11 +2187,21 @@ body:has(dialog[open]) {
     font-size: 92px;
   }
   .tech-metrics strong {
-    font-size: 58px;
+    font-size: clamp(42px, 12vw, 58px);
   }
-  .tech-total > span,
-  .tech-metrics p {
+  .tech-total > span {
     font-size: 10px;
+  }
+  .tech-metrics p {
+    font-size: clamp(11px, 3vw, 14px);
+    gap: 4px;
+  }
+  .tech-metrics i {
+    width: 6px;
+    height: 6px;
+  }
+  .tech-filing dd {
+    font-size: 13px;
   }
   .tech-note {
     font-size: 11px;

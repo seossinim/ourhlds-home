@@ -1,3 +1,4 @@
+import { enterwaDevelopment } from "../development";
 import Link from "next/link";
 import VideoPlayer from "../components/video-player";
 import { contactEmail, contactLink } from "../executive-contacts";
@@ -20,7 +21,7 @@ export default function IRPage() {
     ],
     [
       "enterwa", "Digital Media", "연예Wa닷컴",
-      "대중문화와 스포츠를 다루고 스타와 신인을 함께 조명하는 디지털 미디어입니다.",
+      `대중문화와 스포츠를 다루는 디지털 미디어입니다. 2026년 ${enterwaDevelopment.period}, ${enterwaDevelopment.days}일간 웹사이트의 핵심 기능을 개발했습니다.`,
     ],
     ["1our", "Commerce", "원아우어(1OUR)", "1인 가구에 필요한 생활용품을 기획하고 판매합니다."],
     [
