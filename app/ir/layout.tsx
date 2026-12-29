@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const description =
-  "베리덕 자체 검색 엔진 구축과 연예Wa닷컴 웹사이트 개편 등 다섯 사업의 현황을 소개합니다. 2026년 온라인 IR 발표 자료와 영상을 확인하세요.";
+  "아우어에이치엘디에스의 다섯 서비스와 수익 모델, 자체 검색 기술, 프리시리즈 A 투자유치 목표 5억 원을 공개 IR 자료에서 확인하세요.";
 
 export const metadata: Metadata = {
   title: "기업 정보 · IR",
@@ -11,14 +11,14 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "기업 정보 · IR | OUR H.L.D.S",
     description,
-    images: ["/og-image.png"],
+    images: ["/images/our-hlds-public-ir.jpg"],
   },
   openGraph: {
     title: "기업 정보 · IR | OUR H.L.D.S",
     description,
     siteName: "아우어에이치엘디에스",
     url: "/ir",
-    images: ["/og-image.png"],
+    images: ["/images/our-hlds-public-ir.jpg"],
     locale: "ko_KR",
     type: "website",
   },

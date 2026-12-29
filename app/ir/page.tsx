@@ -1,4 +1,4 @@
-import { enterwaDevelopment } from "../development";
+import Image from "next/image";
 import Link from "next/link";
 import VideoPlayer from "../components/video-player";
 import { contactEmail, contactLink } from "../executive-contacts";
@@ -7,13 +7,13 @@ export default function IRPage() {
   const youtubeId = "E5ID5dzMq_k";
   const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeId}`;
 
-  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf";
-  const irDeckName = "OUR-HLDS-2026-IR.pdf";
+  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=ea28b920";
+  const irDeckName = "OUR-HLDS-Public-IR.pdf";
 
   const cards = [
     [
       "beriduk", "AI Search", "베리덕 4.0",
-      "자체 검색 엔진을 구축하고 웹마스터센터를 열었습니다. 웹사이트 운영자는 사이트를 등록하고 수집 현황을 확인할 수 있습니다.",
+      "차세대 AI 검색 종합 포털입니다. 직접 개발한 검색 엔진으로 웹 문서와 커뮤니티 글을 찾고, AI에 글과 사진, 음성으로 질문할 수 있습니다.",
     ],
     [
       "holoalda", "Community", "홀로알다 2.0",
@@ -21,12 +21,12 @@ export default function IRPage() {
     ],
     [
       "enterwa", "Digital Media", "연예Wa닷컴",
-      `대중문화와 스포츠를 다루는 디지털 미디어입니다. 2026년 ${enterwaDevelopment.period}, ${enterwaDevelopment.days}일간 웹사이트의 핵심 기능을 개발했습니다.`,
+      "대중문화와 스포츠를 다루는 미디어입니다. 기사와 영상으로 스타의 무대 뒤 이야기와 신인의 첫 도전을 전합니다.",
     ],
     ["1our", "Commerce", "원아우어(1OUR)", "1인 가구에 필요한 생활용품을 기획하고 판매합니다."],
     [
       "our-signal", "Marketing", "아우어 시그널",
-      "광고주와 마케터를 연결하는 온라인 광고 플랫폼 OUR SIGNAL을 개발하고 있습니다.",
+      "소상공인이 마케터에게 광고를 의뢰하고 진행 상황과 결과를 한곳에서 확인하도록 설계한 플랫폼입니다.",
     ],
   ];
 
@@ -51,14 +51,14 @@ export default function IRPage() {
 
   const downloadItems = [
     {
-      title: "OUR H.L.D.S 공식 IR DECK",
-      desc: "2026년 온라인 IR 발표 자료 · PDF",
+      title: "OUR H.L.D.S 공개 IR 자료",
+      desc: "Pre-Series A · 투자유치 목표 5억 원 · PDF 13쪽",
       href: irDeckFile,
       label: "PDF 다운로드",
     },
     {
-      title: "IR 발표 영상",
-      desc: "2026년 온라인 IR 발표 영상 · YouTube",
+      title: "2026년 온라인 IR 발표 영상",
+      desc: "발표 당시의 사업 계획 · YouTube",
       href: youtubeUrl,
       label: "영상 바로가기",
     },
@@ -94,12 +94,12 @@ export default function IRPage() {
             <h1 className="mt-6 max-w-4xl text-[40px] font-bold leading-[1.08] tracking-[-0.06em] md:text-[68px]">
               OUR H.L.D.S
               <br />
-              사업 현황과 IR 자료
+              공개 IR 자료
             </h1>
 
             <p className="mt-7 max-w-2xl text-[16px] leading-8 text-black/55">
-              베리덕 자체 검색 엔진 구축부터 연예Wa닷컴 웹사이트 개편까지, 다섯 사업의 진행 상황을 소개합니다.
-              PDF와 영상에는 2026년 온라인 IR 발표 당시의 사업 계획을 담았습니다.
+              베리덕, 홀로알다, 연예Wa닷컴, 원아우어, 아우어 시그널의 고객과 수익 모델을 소개합니다.
+              프리시리즈 A 투자유치 목표는 5억 원입니다.
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -108,7 +108,7 @@ export default function IRPage() {
                 download={irDeckName}
                 className="inline-flex items-center justify-center rounded-full bg-[#111] px-6 py-4 text-[14px] font-bold text-white transition hover:bg-[#12b76a]"
               >
-                IR 자료 다운로드
+                IR PDF 다운로드
               </a>
               <a
                 href={youtubeUrl}
@@ -116,31 +116,42 @@ export default function IRPage() {
                 rel="noreferrer"
                 className="inline-flex items-center justify-center rounded-full border border-black/10 bg-white px-6 py-4 text-[14px] font-bold text-black transition hover:border-[#12b76a] hover:text-[#099250]"
               >
-                IR 영상 보기
+                2026년 발표 영상 보기
               </a>
             </div>
           </div>
 
-          <div className="rounded-[34px] border border-black/10 bg-white p-3 shadow-[0_24px_90px_rgba(0,0,0,0.08)]">
-            <div className="video-frame">
-              <VideoPlayer id={youtubeId} title="OUR H.L.D.S 2026년 온라인 IR 발표 영상" />
-            </div>
-          </div>
+          <a
+            href={irDeckFile}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="OUR H.L.D.S 공개 IR 자료 PDF 열기 (새 창)"
+            className="block overflow-hidden rounded-xl shadow-[0_18px_52px_rgba(12,57,39,0.15)] focus-visible:outline-2 focus-visible:outline-offset-4"
+          >
+            <Image
+              src="/images/our-hlds-public-ir.jpg"
+              alt="OUR H.L.D.S 공개 IR 자료 표지. 프리시리즈 A 투자유치 목표 5억 원"
+              width={1440}
+              height={810}
+              className="h-auto w-full"
+              unoptimized
+            />
+          </a>
         </div>
       </section>
 
       <section className="px-5 pb-24">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.9fr_1.1fr]">
           <div className="rounded-[40px] border border-black/10 bg-white p-8 shadow-[0_20px_70px_rgba(0,0,0,0.045)] md:p-12">
-            <p className="text-[11px] font-bold tracking-[0.28em] text-[#099250]">IR ARCHIVE</p>
+            <p className="text-[11px] font-bold tracking-[0.28em] text-[#099250]">INVESTOR RESOURCES</p>
 
             <h2 className="mt-5 text-[32px] font-bold leading-tight tracking-[-0.055em] md:text-[48px]">
-              2026년 온라인 IR
+              IR 자료와 발표 영상
             </h2>
 
             <p className="mt-6 text-[15px] leading-8 text-black/55">
-              1인 가구 시장을 중심으로 한 브랜드별 수익 모델과 사업 확장 계획을 소개한 발표입니다.
-              이후 달라진 내용은 <a href="#portfolio" className="font-semibold text-[#176b4d] underline">현재 사업 현황</a>에서 확인하세요.
+              공개 자료에는 <a href="#portfolio" className="font-semibold text-[#176b4d] underline">다섯 서비스</a>와 자체 검색 기술, 투자금 활용 계획을 담았습니다.
+              영상은 2026년 온라인 IR 당시의 발표 기록입니다.
             </p>
 
             <div className="mt-8 grid gap-3">
@@ -164,6 +175,10 @@ export default function IRPage() {
                   </div>
                 </a>
               ))}
+            </div>
+
+            <div className="video-frame mt-8 overflow-hidden rounded-xl">
+              <VideoPlayer id={youtubeId} title="OUR H.L.D.S 2026년 온라인 IR 발표 영상" />
             </div>
 
             <div className="mt-8 rounded-[28px] border border-black/10 bg-[#f7f8f6] p-6">
@@ -264,17 +279,16 @@ export default function IRPage() {
 
       <section className="px-5 py-24">
         <div className="mx-auto max-w-7xl rounded-[40px] border border-black/10 bg-white p-8 shadow-[0_20px_70px_rgba(0,0,0,0.045)] md:p-12">
-          <p className="text-[11px] font-bold tracking-[0.28em] text-[#099250]">2026 IR · FUNDING TARGET</p>
+          <p className="text-[11px] font-bold tracking-[0.28em] text-[#099250]">PRE-SERIES A</p>
           <div className="mt-5 grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
             <div>
               <h2 className="text-[34px] font-bold leading-tight tracking-[-0.055em] md:text-[52px]">
-                발표 당시 투자 유치 목표
+                투자유치 목표
                 <br />
                 5억 원
               </h2>
               <p className="mt-6 text-[15px] leading-8 text-black/55">
-                2026년 공개 IR 자료에 제시한 목표입니다. 당시 회사는 플랫폼 개선과 운영 안정화,
-                브랜드 확장, 콘텐츠 제작, 이용자 확대와 신규 서비스 준비에 자금을 활용할 계획을 밝혔습니다.
+                투자금은 베리덕 검색 품질과 홀로알다 라운지 개선, 생활 정보와 인물 인터뷰 제작, 생활용품 브랜드 제휴와 광고주 확보에 사용할 계획입니다.
               </p>
             </div>
             <div className="rounded-[30px] border border-[#12b76a]/20 bg-[#f1fbf5] p-7">
