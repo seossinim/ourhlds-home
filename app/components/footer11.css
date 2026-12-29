@@ -1,0 +1,36 @@
+.closing .closing-nav {
+  grid-template-columns: 29% minmax(0, 1fr);
+}
+.closing .closing-nav nav {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.closing .closing-nav nav > div {
+  min-width: 0;
+}
+.closing .closing-nav nav a {
+  max-width: 100%;
+  padding-block: 5px;
+  line-height: 1.45;
+}
+@media (max-width: 960px) {
+  .closing .closing-nav {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  .closing .closing-nav nav {
+    border-top: 1px solid #c6e6cb2b;
+    padding-top: 28px;
+  }
+}
+@media (max-width: 640px) {
+  .closing .closing-nav nav {
+    gap: 24px 14px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .closing .closing-nav nav a {
+    min-height: 42px;
+    gap: 5px;
+    font-size: 13px;
+  }
+}

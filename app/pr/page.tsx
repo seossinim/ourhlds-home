@@ -1,111 +1,57 @@
-"use client";
-
-import { useState } from "react";
+import Link from "next/link";
+import Contour from "../components/contour";
+import VideoPlayer from "../components/video-player";
+import { beriFilm, beridukNotices, decemberCoverage, holoFilm, launchPress } from "../media";
+import BrandFilm from "../components/brand-film";
 
 export default function PRPage() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
-  const navItems = [
-    { name: "Business", href: "/business" },
-    { name: "CEO", href: "/ceo" },
-    { name: "PR", href: "/pr" },
-    { name: "History", href: "/history" },
-    { name: "CI", href: "/ci" },
-    { name: "Partners", href: "/partners" },
-    { name: "IR", href: "/ir" },
-  ];
-
   const ourSignalPrVideoId = "loAyb63l1iw";
   const ourSignalPrVideoUrl = `https://www.youtube.com/watch?v=${ourSignalPrVideoId}&t=40s`;
 
-  const featured = [
+  const { search, portal, discovery } = beridukNotices;
+  const earlierUpdates = [
     {
-      category: "AI SEARCH PORTAL",
-      date: "2026.10",
-      title: "BERIDUK 4.0 차세대 AI 검색 종합 포털 정식 출시",
-      desc: "OUR H.L.D.S가 AI 검색과 다양한 정보 탐색 경험을 제공하는 차세대 AI 검색 종합 포털 BERIDUK 4.0을 출시하고, 이용자 의견을 반영한 단계적 서비스 고도화에 나섭니다.",
-      links: [
-        ["한국목재신문", "https://www.woodkorea.co.kr/news/articleView.html?idxno=91993"],
-        ["하이뉴스", "https://www.hinews.co.kr/view.php?ud=202610211223446219284fa285d_48"],
-        ["공식 홈페이지", "https://www.beriduk.com"],
-      ],
+      notice: portal,
+      title: "신규 서비스 13종 출시와 음성검색 개선",
+      summary: "베리로그에서 글을 기록하고, 베리큐에서 질문하고, 베리클럽에서 관심사가 같은 사람들과 대화를 나눌 수 있습니다.",
     },
     {
-      category: "STARTUP",
+      notice: discovery,
+      title: "AI 카메라 검색과 나의 보관함 도입",
+      summary: "사진으로 검색하고, 쇼핑 상품과 동영상, 쇼츠를 둘러보다 마음에 드는 콘텐츠를 나의 보관함에 저장할 수 있습니다.",
+    },
+  ];
+
+  const highlights = [
+    {
+      id: "beriduk-launch",
+      date: "2026.10",
+      title: "베리덕 4.0 정식 출시",
+      summary: "AI 검색과 뉴스, 쇼핑, 동영상을 한곳에서 이용할 수 있는 종합 포털을 선보였습니다.",
+      coverage: "beriduk-coverage",
+    },
+    {
+      id: "startup-forum",
       date: "2026.09",
       title: "코리아스타트업포럼 10주년 제주 행사 참여",
-      desc: "코리아스타트업포럼 10주년 제주 행사에 참여해 스타트업·IT·미디어 관계자들과 교류하고, 청년 1인 가구를 위한 서비스 생태계와 장기 사업 비전을 공유했습니다.",
-      links: [
-        [
-          "경상일보",
-          "https://www.ksilbo.co.kr/news/articleView.html?idxno=1068152",
-        ],
-        [
-          "피앤피뉴스",
-          "https://www.gosiweek.com/article/1065573775115606",
-        ],
-      ],
+      summary: "스타트업·IT·미디어 관계자들과 청년 1인 가구를 위한 서비스와 장기 사업 계획을 공유했습니다.",
+      coverage: "forum-coverage",
     },
     {
-      category: "AI SERVICE",
+      id: "holoalda-voice",
       date: "2026.08",
-      title: "홀로알다 AI 캐릭터 ‘으니·예니’ 음성 서비스 베타 공개",
-      desc: "홀로알다 AI 캐릭터 ‘으니·예니’에 STT·TTS 기반 음성 대화 기능을 적용해 텍스트 중심의 AI 대화를 음성 상호작용으로 확장했습니다.",
-      links: [
-        [
-          "데일리경제",
-          "https://www.kdpress.co.kr/news/articleView.html?idxno=207559",
-        ],
-        [
-          "피앤피뉴스",
-          "https://www.gosiweek.com/article/1065574909826630",
-        ],
-      ],
+      title: "홀로알다 ‘으니·예니’ 음성 서비스 베타 공개",
+      summary: "홀로알다의 AI 캐릭터 으니·예니와 목소리로 대화를 나눌 수 있도록 음성 인식과 합성 기술을 적용했습니다.",
+      coverage: "voice-coverage",
     },
-    {
-      category: "SERVICE PR",
-      date: "2026.06",
-      title: "OUR SIGNAL 서비스 PR 영상 공개",
-      desc: "온라인 광고·마케팅 플랫폼 OUR SIGNAL의 서비스 구조와 활용 방향을 소개하는 공식 PR 영상을 공개했습니다.",
-      links: [["YouTube", ourSignalPrVideoUrl]],
-    },
-    {
-      category: "AI SERVICE",
-      date: "2026.04",
-      title: "홀로알다 AI 감정피드백 기능 개발 및 실적용",
-      desc: "1인 가구 커뮤니티 홀로알다에 AI 기반 감정 피드백 기능을 적용하며 서비스 고도화를 진행했습니다.",
-      links: [
-        [
-          "시민일보",
-          "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160281124101629",
-        ],
-        [
-          "하이뉴스",
-          "https://www.hinews.co.kr/view.php?ud=202604151643048889dacadeb388_48",
-        ],
-      ],
-    },
-    {
-      category: "BRAND LAUNCH",
-      date: "2025.09",
-      title: "온라인 광고 브랜드 OUR SIGNAL 론칭",
-      desc: "소상공인과 초기 브랜드를 위한 온라인 광고·마케팅 플랫폼 브랜드 OUR SIGNAL을 선보였습니다.",
-      links: [
-        [
-          "경상일보",
-          "https://www.ksilbo.co.kr/news/articleView.html?idxno=1035679",
-        ],
-        [
-          "하이뉴스",
-          "https://www.hinews.co.kr/view.php?ud=202509011535381850b28ba9f00a_48",
-        ],
-      ],
-    },
-
   ];
 
   const pressList = [
+    ...decemberCoverage,
+    { ...launchPress[0], id: "holoalda-coverage" },
+    ...launchPress.slice(1),
     {
+      id: "beriduk-coverage",
       category: "AI SEARCH PORTAL",
       date: "2026.10",
       title: "베리덕 차세대 AI 검색 종합 포털 정식 출시",
@@ -122,10 +68,10 @@ export default function PRPage() {
       url: "https://www.hinews.co.kr/view.php?ud=202610211223446219284fa285d_48",
     },
     {
+      id: "forum-coverage",
       category: "STARTUP",
       date: "2026.09",
-      title:
-        "아우어에이치엘디에스, 코스포 10주년 제주 소셜임팩트 캠페인 참여",
+      title: "아우어에이치엘디에스, 코스포 10주년 제주 소셜임팩트 캠페인 참여",
       desc: "코리아스타트업포럼 10주년을 맞아 제주에서 진행된 소셜임팩트 캠페인에 참여해 지역사회와 함께하는 활동을 진행했습니다.",
       media: "경상일보",
       url: "https://www.ksilbo.co.kr/news/articleView.html?idxno=1068152",
@@ -133,17 +79,16 @@ export default function PRPage() {
     {
       category: "STARTUP",
       date: "2026.09",
-      title:
-        "아우어에이치엘디에스, 코스포 10주년 제주 행사 참여…1인 가구 생태계 비전 공유",
+      title: "아우어에이치엘디에스, 코스포 10주년 제주 행사 참여…1인 가구 생태계 비전 공유",
       desc: "코리아스타트업포럼 10주년 제주 행사에서 스타트업·IT·미디어 관계자들과 교류하고 청년 1인 가구 서비스 생태계와 장기 사업 비전을 공유했습니다.",
       media: "피앤피뉴스",
       url: "https://www.gosiweek.com/article/1065573775115606",
     },
     {
+      id: "voice-coverage",
       category: "AI SERVICE",
       date: "2026.08",
-      title:
-        "아우어에이치엘디에스, 홀로알다 AI 캐릭터 음성 대화 베타 기능 도입",
+      title: "아우어에이치엘디에스, 홀로알다 AI 캐릭터 음성 대화 베타 기능 도입",
       desc: "홀로알다에 AI 캐릭터 음성 대화 기능을 베타 버전으로 도입하며 텍스트 중심의 AI 대화를 음성 상호작용으로 확장했습니다.",
       media: "데일리경제",
       url: "https://www.kdpress.co.kr/news/articleView.html?idxno=207559",
@@ -151,8 +96,7 @@ export default function PRPage() {
     {
       category: "AI SERVICE",
       date: "2026.08",
-      title:
-        "스타트업 아우어에이치엘디에스, 홀로알다 AI 캐릭터 ‘으니·예니’ 음성 서비스 베타 공개",
+      title: "스타트업 아우어에이치엘디에스, 홀로알다 AI 캐릭터 ‘으니·예니’ 음성 서비스 베타 공개",
       desc: "AI 캐릭터 으니·예니에 음성 인식(STT)과 음성 합성(TTS)을 적용하고 캐릭터별 성격과 음성을 살린 음성 서비스를 공개했습니다.",
       media: "피앤피뉴스",
       url: "https://www.gosiweek.com/article/1065574909826630",
@@ -168,8 +112,7 @@ export default function PRPage() {
     {
       category: "IR",
       date: "2026.06",
-      title:
-        "스타트업 아우어에이치엘디에스 서은호 대표, 온라인 공개 IR DECK 진행",
+      title: "스타트업 아우어에이치엘디에스 서은호 대표, 온라인 공개 IR DECK 진행",
       desc: "1인 가구 라이프스타일 생태계 구축을 위한 콘텐츠·커뮤니티·커머스·광고 연결 구조와 성장 전략을 공개했습니다.",
       media: "한국목재신문",
       url: "https://www.woodkorea.co.kr/news/articleView.html?idxno=89681",
@@ -265,80 +208,9 @@ export default function PRPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-[#f7f8f6] text-[#111]">
-      <header className="fixed left-0 top-0 z-50 w-full border-b border-black/10 bg-white/80 backdrop-blur-xl">
-        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5">
-          <a
-            href="/"
-            onClick={() => setMobileMenuOpen(false)}
-            className="flex items-center gap-3"
-          >
-            <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#111] text-[11px] font-bold text-white">
-              OUR
-            </div>
-            <div>
-              <p className="text-[13px] font-bold tracking-[0.24em]">
-                OUR H.L.D.S
-              </p>
-              <p className="text-[11px] text-black/45">
-                One-person lifestyle startup
-              </p>
-            </div>
-          </a>
-
-          <nav className="hidden items-center gap-6 text-[13px] font-medium text-black/50 xl:flex">
-            {navItems.map((item) => (
-              <a key={item.name} href={item.href} className="hover:text-black">
-                {item.name}
-              </a>
-            ))}
-          </nav>
-
-          <div className="flex items-center gap-3">
-            <a
-              href="/contact"
-              className="hidden rounded-full bg-[#111] px-5 py-2.5 text-[13px] font-semibold text-white transition hover:bg-[#12b76a] sm:inline-flex"
-            >
-              Contact
-            </a>
-
-            <button
-              onClick={() => setMobileMenuOpen((prev) => !prev)}
-              className="flex h-11 w-11 items-center justify-center rounded-2xl border border-black/10 bg-white text-[20px] font-bold text-black transition hover:bg-[#f1f3ef] xl:hidden"
-              aria-label="모바일 메뉴"
-            >
-              {mobileMenuOpen ? "×" : "☰"}
-            </button>
-          </div>
-        </div>
-
-        {mobileMenuOpen && (
-          <div className="border-t border-black/10 bg-white/95 px-5 py-4 shadow-[0_20px_40px_rgba(0,0,0,0.08)] backdrop-blur-xl xl:hidden">
-            <nav className="mx-auto flex max-w-7xl flex-col">
-              {navItems.map((item) => (
-                <a
-                  key={item.name}
-                  href={item.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="border-b border-black/5 py-4 text-[15px] font-semibold text-black/70 transition hover:text-[#12b76a]"
-                >
-                  {item.name}
-                </a>
-              ))}
-
-              <a
-                href="/contact"
-                onClick={() => setMobileMenuOpen(false)}
-                className="mt-4 rounded-2xl bg-[#111] px-5 py-4 text-center text-[14px] font-bold text-white"
-              >
-                Contact
-              </a>
-            </nav>
-          </div>
-        )}
-      </header>
-
+    <main id="main-content" className="inner-page inner-pr">
       <section className="relative overflow-hidden px-5 pb-20 pt-36">
+        <Contour angle={-11} />
         <div className="absolute right-[-140px] top-[120px] h-[420px] w-[420px] rounded-full bg-[#12b76a]/20 blur-3xl" />
         <div className="absolute bottom-[-140px] left-[-120px] h-[360px] w-[360px] rounded-full bg-[#d9f99d]/45 blur-3xl" />
 
@@ -354,18 +226,160 @@ export default function PRPage() {
           </h1>
 
           <p className="mt-7 max-w-2xl text-[16px] leading-8 text-black/55">
-            언론 보도, 강연, 브랜드 출시, 콘텐츠 활동을 통해 라이프스타일 플랫폼부터
-            차세대 AI 검색 종합 포털까지 OUR H.L.D.S의 도전과 성장 과정을 전합니다.
+            베리덕과 홀로알다의 새로운 기능, 브랜드 영상, 연예Wa닷컴 재창간 준비 소식과 주요 언론 보도를 만나보세요.
           </p>
+        </div>
+        <nav aria-label="페이지 내 이동" className="section-index">
+          <a href="#beriduk-update">
+            베리덕 4.0<span aria-hidden="true">↓</span>
+          </a>
+          <a href="#enterwa">
+            연예Wa닷컴<span aria-hidden="true">↓</span>
+          </a>
+          <a href="#executive-update">
+            AI 경영진<span aria-hidden="true">↓</span>
+          </a>
+          <a href="#holoalda-launch">
+            홀로알다 2.0<span aria-hidden="true">↓</span>
+          </a>
+          <a href="#press-list">
+            언론 보도<span aria-hidden="true">↓</span>
+          </a>
+        </nav>
+      </section>
+
+      <section id="beriduk-update" aria-labelledby="search-announcement" className="px-5 pr-spotlight">
+        <div className="mx-auto max-w-7xl pr-opening">
+          <div className="pr-intro">
+            <p className="pr-overline">
+              <time dateTime={search.date}>{search.date.replaceAll("-", ".")}</time> · BERIDUK 4.0
+            </p>
+            <h2 id="search-announcement">
+              베리덕 자체 검색 엔진 구축
+              <br />
+              웹마스터센터 정식 오픈
+            </h2>
+            <p>
+              베리덕이 자체 검색 엔진과 검색 알고리즘을 구축했습니다. 사이트 운영자는 웹마스터센터에서 사이트 소유권을
+              확인하고 사이트맵을 제출하거나 페이지 색인을 요청할 수 있습니다.
+            </p>
+            <p>세부 검색 기능과 개인화 기능은 순차적으로 적용합니다.</p>
+            <div className="pr-resources">
+              <a href={search.url} title={search.title} target="_blank" rel="noopener noreferrer">
+                공식 공지 보기 <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://blog.naver.com/beriduk/224535634656" target="_blank" rel="noopener noreferrer">
+                베리덕 블로그 <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+          <figure id="beriduk-film">
+            <VideoPlayer id={beriFilm.id} title={beriFilm.title} />
+            <figcaption>
+              <div>
+                <h3>{beriFilm.title} · 30초</h3>
+                <p>{beriFilm.description}</p>
+              </div>
+              <a href="https://www.youtube.com/watch?v=hEdMAc5fWPk" target="_blank" rel="noopener noreferrer">
+                이전 CF <span aria-hidden="true">↗</span>
+              </a>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
+      <section id="beriduk-services" className="px-5 pr-releases" aria-labelledby="release-title">
+        <div className="mx-auto max-w-7xl">
+          <h2 id="release-title">베리덕 4.0 주요 업데이트</h2>
+          {earlierUpdates.map(({ notice, title, summary }) => (
+            <article key={notice.url}>
+              <time dateTime={notice.date}>{notice.date.replaceAll("-", ".")}</time>
+              <div>
+                <h3>{title}</h3>
+                <p>{summary}</p>
+                {notice === portal && (
+                  <details>
+                    <summary>신규 서비스 13종 보기</summary>
+                    <p>
+                      베리로그, 베리큐, 베리클럽, 베리핑, 베리피드, 베리폼, 베리데이, 베리노트, 베리픽, 베리툴,
+                      베리링크, 베리트렌드, 베리운세
+                    </p>
+                  </details>
+                )}
+              </div>
+              <a href={notice.url} title={notice.title} aria-label={notice.title} target="_blank" rel="noopener noreferrer">
+                공식 공지 <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="company-update" id="enterwa">
+        <div>
+          <div>
+            <span className="update-date">2026.12 · MEDIA</span>
+            <h2>연예Wa닷컴 재창간 준비</h2>
+          </div>
+          <div>
+            <p>
+              아우어에이치엘디에스가 연예Wa닷컴의 재창간을 준비하고 있습니다. 과거 기사를 정리하고,
+              연예·스포츠 소식과 영상 콘텐츠를 함께 볼 수 있도록 사이트를 새롭게 구성하고 있습니다.
+            </p>
+            <Link className="line-link" href="/business#enterwa">
+              연예Wa닷컴 소개 <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="company-update" id="executive-update">
+        <div>
+          <div>
+            <span className="update-date">2026.12.14 · COMPANY UPDATE</span>
+            <h2>AI C-Level 경영지원 체계 출범</h2>
+          </div>
+          <div>
+            <p>
+              아우어에이치엘디에스는 12월 11일 자비스(JARVIS)를 선임 AI 최고기술책임자로, 프라이데이(FRIDAY)를 AI
+              최고전략책임자로, 에디스(EDITH)를 AI 최고행정책임자로 선임했습니다.
+            </p>
+            <p>
+              12월 12일 자체 통합 경영시스템 AI EXECUTIVE OFFICE 운영을 시작하고, 14일 AI 경영지원 체계를 공식 발표했습니다.
+            </p>
+            <Link className="line-link" href="/ceo#executives">
+              경영진 소개 <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+      <section id="holoalda-launch" className="launch-pr">
+        <div>
+          <p className="eyebrow">
+            <span /> 2026.12.01 / LAUNCH
+          </p>
+          <h2>
+            홀로알다 2.0
+            <br />
+            정식 출시
+          </h2>
+          <p>
+            혼자 사는 사람들이 일상의 고민과 자취 경험을 익명으로 나눕니다. 생활비를 기록하고,
+            청년 지원 정보를 찾거나 AI 생활 도우미와 함께 하루를 계획할 수 있습니다.
+          </p>
+          <div className="press-links">
+            <a href="#holoalda-coverage">12월 3일 출시 보도 2건 ↓</a>
+            <a href="https://holoalda.com" target="_blank" rel="noopener noreferrer">홀로알다 방문 ↗</a>
+          </div>
+        </div>
+        <div className="news-video">
+          <BrandFilm single={holoFilm} />
+        </div>
+      </section>
       <section className="px-5 pb-24">
         <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[0.92fr_1.08fr]">
           <div>
-            <p className="text-[11px] font-bold tracking-[0.28em] text-[#099250]">
-              SERVICE PR VIDEO
-            </p>
+            <p className="text-[11px] font-bold tracking-[0.28em] text-[#099250]">SERVICE PR VIDEO</p>
 
             <h2 className="mt-5 text-[32px] font-bold leading-tight tracking-[-0.055em] md:text-[48px]">
               OUR SIGNAL
@@ -374,8 +388,7 @@ export default function PRPage() {
             </h2>
 
             <p className="mt-6 text-[15px] leading-8 text-black/55">
-              온라인 광고·마케팅 플랫폼 OUR SIGNAL의 서비스 방향과 활용
-              구조를 소개하는 공식 PR 영상입니다.
+              온라인 광고·마케팅 플랫폼 OUR SIGNAL의 서비스 방향과 활용 구조를 소개하는 공식 PR 영상입니다.
             </p>
 
             <a
@@ -389,14 +402,8 @@ export default function PRPage() {
           </div>
 
           <div className="rounded-[34px] border border-black/10 bg-white p-3 shadow-[0_24px_90px_rgba(0,0,0,0.08)]">
-            <div className="aspect-video overflow-hidden rounded-[26px] bg-black">
-              <iframe
-                className="h-full w-full"
-                src={`https://www.youtube.com/embed/${ourSignalPrVideoId}?start=40`}
-                title="OUR SIGNAL Service PR Video"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-              />
+            <div className="video-frame">
+              <VideoPlayer id={ourSignalPrVideoId} title="OUR SIGNAL 서비스 소개" start={40} />
             </div>
           </div>
         </div>
@@ -404,59 +411,27 @@ export default function PRPage() {
 
       <section className="px-5 pb-24">
         <div className="mx-auto max-w-7xl">
-          <p className="text-[11px] font-bold tracking-[0.28em] text-[#099250]">
-            FEATURED PR
-          </p>
-
-          <div className="mt-10 grid gap-6 lg:grid-cols-3">
-            {featured.map((item) => (
-              <article
-                key={item.title}
-                className="rounded-[34px] border border-black/10 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_60px_rgba(0,0,0,0.08)]"
-              >
-                <div className="flex items-center justify-between gap-4">
-                  <p className="rounded-full bg-[#e9fbf1] px-4 py-2 text-[11px] font-bold tracking-[0.18em] text-[#099250]">
-                    {item.category}
-                  </p>
-                  <p className="text-[13px] font-bold text-black/35">
-                    {item.date}
-                  </p>
-                </div>
-
-                <h2 className="mt-6 text-[25px] font-bold leading-tight tracking-[-0.05em]">
-                  {item.title}
-                </h2>
-
-                <p className="mt-5 text-[14px] leading-7 text-black/55">
-                  {item.desc}
-                </p>
-
-                <div className="mt-7 flex flex-wrap gap-2">
-                  {item.links.map(([label, url]) => (
-                    <a
-                      key={url}
-                      href={url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="rounded-full border border-black/10 bg-[#f7f8f6] px-4 py-2 text-[12px] font-bold text-black/55 transition hover:border-[#12b76a] hover:text-[#099250]"
-                    >
-                      {label} →
-                    </a>
-                  ))}
-                </div>
+          <h2 className="pr-past-title">지난 주요 소식</h2>
+          <div className="grid gap-6 lg:grid-cols-3">
+            {highlights.map((item) => (
+              <article key={item.id} id={item.id} className="pr-past-story">
+                <time dateTime={item.date.replace(".", "-")}>{item.date}</time>
+                <h3>{item.title}</h3>
+                <p>{item.summary}</p>
+                <a href={`#${item.coverage}`} aria-label={item.title + " 관련 보도 보기"}>
+                  관련 보도 보기 <span aria-hidden="true">↓</span>
+                </a>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="bg-white px-5 py-24">
+      <section id="press-list" className="bg-white px-5 py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <div>
-              <p className="text-[11px] font-bold tracking-[0.28em] text-[#099250]">
-                PRESS RELEASE
-              </p>
+              <p className="text-[11px] font-bold tracking-[0.28em] text-[#099250]">PRESS RELEASE</p>
               <h2 className="mt-4 text-[34px] font-bold leading-tight tracking-[-0.055em] md:text-[54px]">
                 주요 언론 보도와
                 <br />
@@ -465,45 +440,37 @@ export default function PRPage() {
             </div>
 
             <p className="max-w-md text-[15px] leading-7 text-black/50">
-              회사의 성장 흐름을 보여줄 수 있는 대표 보도와 대외 활동을
-              중심으로 정리했습니다.
+              보도일과 매체를 확인하고 제목을 선택하면 원문을 새 창에서 읽을 수 있습니다.
             </p>
           </div>
 
           <div className="grid gap-5">
             {pressList.map((item) => (
               <a
-                key={`${item.media}-${item.title}`}
+                id={"id" in item && typeof item.id === "string" ? item.id : undefined}
+                key={item.url}
                 href={item.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group grid gap-5 rounded-[30px] border border-black/10 bg-[#f7f8f6] p-6 transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-[0_20px_60px_rgba(0,0,0,0.06)] md:grid-cols-[0.22fr_1fr_0.22fr]"
               >
                 <div>
-                  <p className="text-[11px] font-bold tracking-[0.2em] text-[#099250]">
-                    {item.category}
-                  </p>
-                  <p className="mt-3 text-[15px] font-bold text-black/40">
-                    {item.date}
-                  </p>
+                  <p className="text-[11px] font-bold tracking-[0.2em] text-[#099250]">{item.category}</p>
+                  <p className="mt-3 text-[15px] font-bold text-black/40">{item.date}</p>
                 </div>
 
                 <div>
                   <h3 className="text-[22px] font-bold leading-tight tracking-[-0.045em] group-hover:text-[#099250]">
                     {item.title}
                   </h3>
-                  <p className="mt-3 text-[14px] leading-7 text-black/55">
-                    {item.desc}
-                  </p>
+                  {"desc" in item && typeof item.desc === "string" && (
+                    <p className="mt-3 text-[14px] leading-7 text-black/55">{item.desc}</p>
+                  )}
                 </div>
 
                 <div className="flex flex-col justify-between md:items-end">
-                  <p className="text-[13px] font-bold text-black/40">
-                    {item.media}
-                  </p>
-                  <p className="mt-5 text-[13px] font-bold text-[#099250]">
-                    Read More →
-                  </p>
+                  <p className="text-[13px] font-bold text-black/40">{item.media}</p>
+                  <p className="mt-5 text-[13px] font-bold text-[#099250]">Read More →</p>
                 </div>
               </a>
             ))}
@@ -514,9 +481,7 @@ export default function PRPage() {
       <section className="bg-[#111] px-5 py-24 text-white">
         <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
-            <p className="text-[11px] font-bold tracking-[0.28em] text-[#8fffc1]">
-              MEDIA VALUE
-            </p>
+            <p className="text-[11px] font-bold tracking-[0.28em] text-[#8fffc1]">MEDIA VALUE</p>
 
             <h2 className="mt-4 text-[34px] font-bold leading-tight tracking-[-0.055em] md:text-[52px]">
               콘텐츠와 사업,
@@ -531,95 +496,17 @@ export default function PRPage() {
             {[
               ["Press", "언론 보도를 통해 회사와 서비스의 신뢰도를 쌓습니다."],
               ["Lecture", "강연과 행사 참여로 스타트업 경험을 공유합니다."],
-              [
-                "Brand",
-                "라이프스타일과 AI 검색을 아우르는 브랜드 가치를 확장합니다.",
-              ],
-              [
-                "Content",
-                "콘텐츠 제작 경험을 기반으로 사람과 시장을 연결합니다.",
-              ],
+              ["Brand", "라이프스타일과 AI 검색을 아우르는 브랜드 가치를 확장합니다."],
+              ["Content", "콘텐츠 제작 경험을 기반으로 사람과 시장을 연결합니다."],
             ].map(([title, desc]) => (
-              <div
-                key={title}
-                className="rounded-[26px] border border-white/10 bg-white/[0.05] p-6"
-              >
-                <p className="text-[20px] font-bold tracking-[-0.04em]">
-                  {title}
-                </p>
-                <p className="mt-4 text-[14px] leading-7 text-white/50">
-                  {desc}
-                </p>
+              <div key={title} className="rounded-[26px] border border-white/10 bg-white/[0.05] p-6">
+                <p className="text-[20px] font-bold tracking-[-0.04em]">{title}</p>
+                <p className="mt-4 text-[14px] leading-7 text-white/50">{desc}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
-
-      <footer className="bg-white px-5 py-12 text-[#111]">
-        <div className="mx-auto max-w-7xl rounded-[32px] border border-black/10 bg-[#f7f8f6] p-7 md:p-10">
-          <div className="grid gap-10 lg:grid-cols-[0.9fr_1.6fr]">
-            <div>
-              <p className="text-[20px] font-bold tracking-[-0.04em]">
-                OUR H.L.D.S
-              </p>
-              <p className="mt-1 text-[13px] text-black/45">
-                아우어 에이치엘디에스
-              </p>
-              <p className="mt-5 max-w-sm text-[13px] leading-6 text-black/50">
-                제품 기획 / 유통 / 판매 / 플랫폼 / 온라인 광고 & 마케팅 / AI 검색 & 기술
-              </p>
-            </div>
-
-            <div className="grid gap-5 text-[12px] leading-6 text-black/50 md:grid-cols-2">
-              <div>
-                <p className="mb-3 text-[13px] font-bold text-black/80">
-                  Company
-                </p>
-                <p>사업자 등록 번호 : 697-36-01404</p>
-                <p>통신판매업 신고번호 : 제 2024-광주동구-0363호</p>
-                <p>
-                  사업장 소재지 : 전남광주통합특별시 동구 백서로125번길 34-2
-                  5층 아이27호
-                </p>
-                <p>물류 창고 소재지 : 계약 예정</p>
-              </div>
-
-              <div>
-                <p className="mb-3 text-[13px] font-bold text-black/80">
-                  Contact
-                </p>
-                <p>비즈니스 문의 : hologadese@naver.com</p>
-                <p>대표번호 : 0507-1350-5806</p>
-                <p>카카오채널 : @ourhlds</p>
-                <p>운영시간 : 평일 AM 09:00 - PM 06:00</p>
-              </div>
-
-              <div className="md:col-span-2">
-                <p className="mb-3 text-[13px] font-bold text-black/80">
-                  Account
-                </p>
-                <p>
-                  기업 계좌 1 : 카카오뱅크 3333-31-2546318
-                  [아우어에이치엘디에스]
-                </p>
-                <p>
-                  기업 계좌 2 : 국민은행 773901-01-613735
-                  [아우어에이치엘디에스]
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-8 flex flex-col gap-2 border-t border-black/10 pt-6 text-[11px] text-black/35 md:flex-row md:items-center md:justify-between">
-            <p>
-              Copyright © OUR H.L.D.S(아우어 에이치엘디에스) All Rights
-              Reserved.
-            </p>
-            <p>One-person lifestyle company based in Gwangju.</p>
-          </div>
-        </div>
-      </footer>
     </main>
   );
 }
