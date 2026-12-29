@@ -1,346 +1,397 @@
+import Link from "next/link";
+import Image from "next/image";
+import BrandFilm from "./components/brand-film";
+import OurMotion from "./components/our-motion";
+import { LeadershipSection } from "./components/leadership";
+import BusinessAreas from "./components/business-areas";
+import { Icon } from "./components/icons";
+import "./home11.css";
 
-"use client";
-
-import { useState } from "react";
-
+const brands = [
+  {
+    name: "BERIDUK",
+    version: "4.0",
+    kr: "베리덕",
+    tag: "AI SEARCH & DISCOVERY",
+    desc: "자체 검색 엔진으로 웹 문서와 커뮤니티 글을 찾고, AI에 이어서 질문할 수 있는 차세대 AI 검색 종합 포털입니다.",
+    image: "/images/beriduk/mark.webp",
+    href: "https://www.beriduk.com",
+    style: "beriduk",
+  },
+  {
+    name: "HOLOALDA",
+    version: "2.0",
+    kr: "홀로알다",
+    tag: "COMMUNITY & LIFE",
+    desc: "혼자 사는 이웃과 익명으로 일상을 나누고, 생활비 관리부터 한 끼 식사까지 생활에 필요한 도움을 받습니다.",
+    image: "/images/holoalda/full-logo.webp",
+    href: "https://holoalda.com",
+    style: "holoalda",
+  },
+  {
+    name: "ENTERWA",
+    version: "",
+    kr: "연예Wa닷컴",
+    status: "재창간 준비 중",
+    tag: "DIGITAL MEDIA",
+    desc: "연예와 스포츠 현장의 이야기를 기사와 영상으로 전할 준비를 하고 있습니다.",
+    image: "/images/enterwa/logo.svg",
+    href: "/business#enterwa",
+    style: "enterwa",
+  },
+  {
+    name: "1OUR",
+    version: "",
+    kr: "원아우어",
+    tag: "LIFESTYLE COMMERCE",
+    desc: "혼자 사는 사람에게 필요한 생활용품을 기획하고 판매합니다.",
+    image: "/images/1our/mark.webp",
+    href: "/business#1our",
+    style: "oneour",
+  },
+  {
+    name: "OUR SIGNAL",
+    version: "",
+    kr: "아우어 시그널",
+    status: "개발 중",
+    tag: "DIGITAL MARKETING",
+    desc: "광고주가 캠페인에 맞는 마케터를 만날 수 있는 플랫폼을 개발하고 있습니다.",
+    image: "/images/oursignal/mark.webp",
+    href: "/business#our-signal",
+    style: "oursignal",
+  },
+];
+const partners = [
+  ["ksf", "코리아스타트업포럼"],
+  ["nextunicorn", "넥스트유니콘"],
+  ["squares", "스퀘어스"],
+  ["innovforest", "혁신의숲"],
+];
 export default function Home() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
-  const navItems = [
-    { name: "Business", href: "/business" },
-    { name: "CEO", href: "/ceo" },
-    { name: "PR", href: "/pr" },
-    { name: "History", href: "/history" },
-    { name: "CI", href: "/ci" },
-    { name: "Partners", href: "/partners" },
-    { name: "IR", href: "/ir" },
-  ];
-
-  const brands = [
-    ["1OUR", "1인 가구 라이프스타일 커머스"],
-    ["홀로알다", "1인 가구 익명 커뮤니티"],
-    ["OUR SIGNAL", "온라인 광고 & 마케팅 플랫폼"],
-    ["BERIDUK", "차세대 AI 검색 종합 포털"],
-  ];
-
-  const businessAreas = [
-    {
-      title: "제품 기획",
-      desc: "라이프스타일에 필요한 제품과 서비스를 기획합니다.",
-    },
-    {
-      title: "유통 / 판매",
-      desc: "다양한 상품을 발굴하고 소비자와 연결합니다.",
-    },
-    {
-      title: "플랫폼",
-      desc: "커뮤니티와 디지털 서비스를 통해 새로운 경험을 제공합니다.",
-    },
-    {
-      title: "온라인 광고 & 마케팅",
-      desc: "브랜드와 소비자를 연결하는 마케팅 서비스를 제공합니다.",
-    },
-    {
-      title: "AI 검색 & 기술",
-      desc: "차세대 AI 검색 기술을 통해 정보 탐색의 새로운 가능성을 확장합니다.",
-    },
-  ];
-
   return (
-    <main className="min-h-screen bg-[#f7f8f6] text-[#111]">
-      <header className="fixed left-0 top-0 z-50 w-full border-b border-black/10 bg-white/80 backdrop-blur-xl">
-        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5">
-          <a
-            href="/"
-            onClick={() => setMobileMenuOpen(false)}
-            className="flex items-center gap-3"
-          >
-            <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#111] text-[11px] font-bold text-white">
-              OUR
+    <main id="main-content" className="home-page">
+      <section className="signature-hero" id="top">
+        <div className="hero-layout site-wrap">
+          <div className="hero-copy">
+            <div className="hero-kicker">
+              <span /> INDEPENDENT TECHNOLOGY &amp; LIFESTYLE <i /> EST. 2024
             </div>
-            <div>
-              <p className="text-[13px] font-bold tracking-[0.24em]">
-                OUR H.L.D.S
-              </p>
-              <p className="text-[11px] text-black/45">
-                One-person lifestyle startup
-              </p>
+            <h1>
+              Lifestyle
+              <br />
+              beyond
+              <br />
+              <em>
+                borders<span>.</span>
+              </em>
+            </h1>
+            <h2>
+              일상의 경계를 넘어,
+              <br />
+              새로운 가능성을 연결합니다.
+            </h2>
+            <p>아우어에이치엘디에스는 AI 검색, 커뮤니티, 커머스와 디지털 미디어로 사람과 정보, 브랜드를 잇습니다.</p>
+            <div className="hero-actions">
+              <Link className="hero-cta" href="/business">
+                비즈니스 알아보기 <Icon name="diagonal" />
+              </Link>
+              <Link className="hero-secondary" href="#identity">
+                OUR 이야기 <Icon name="down" />
+              </Link>
             </div>
+          </div>
+          <OurMotion />
+        </div>
+        <div className="hero-bottom site-wrap">
+          <span>
+            OUR H.L.D.S <i /> GWANGJU, KOREA
+          </span>
+          <a href="#identity">
+            SCROLL TO EXPLORE <Icon name="down" />
           </a>
-
-          <nav className="hidden items-center gap-6 text-[13px] font-medium text-black/50 xl:flex">
-            {navItems.map((item) => (
-              <a
-                key={item.name}
-                href={item.href}
-                className="hover:text-black"
-              >
-                {item.name}
-              </a>
-            ))}
-          </nav>
-
-          <div className="flex items-center gap-3">
-            <a
-              href="/contact"
-              className="hidden rounded-full bg-[#111] px-5 py-2.5 text-[13px] font-semibold text-white transition hover:bg-[#12b76a] sm:inline-flex"
-            >
-              Contact
-            </a>
-
-            <button
-              onClick={() => setMobileMenuOpen((prev) => !prev)}
-              className="flex h-11 w-11 items-center justify-center rounded-2xl border border-black/10 bg-white text-[20px] font-bold text-black transition hover:bg-[#f1f3ef] xl:hidden"
-              aria-label="모바일 메뉴"
-            >
-              {mobileMenuOpen ? "×" : "☰"}
-            </button>
+        </div>
+      </section>
+      <section id="identity" className="identity-section site-wrap">
+        <div className="identity-aside">
+          <p className="eyebrow">
+            <span /> WHO WE ARE / 01
+          </p>
+          <div className="identity-date">
+            <small>ESTABLISHED IN</small>
+            <strong>
+              2024<span>.</span>
+            </strong>
+            <span>JULY 19 · GWANGJU</span>
           </div>
         </div>
-
-        {mobileMenuOpen && (
-          <div className="border-t border-black/10 bg-white/95 px-5 py-4 shadow-[0_20px_40px_rgba(0,0,0,0.08)] backdrop-blur-xl xl:hidden">
-            <nav className="mx-auto flex max-w-7xl flex-col">
-              {navItems.map((item) => (
-                <a
-                  key={item.name}
-                  href={item.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="border-b border-black/5 py-4 text-[15px] font-semibold text-black/70 transition hover:text-[#12b76a]"
-                >
-                  {item.name}
-                </a>
-              ))}
-
-              <a
-                href="/contact"
-                onClick={() => setMobileMenuOpen(false)}
-                className="mt-4 rounded-2xl bg-[#111] px-5 py-4 text-center text-[14px] font-bold text-white"
-              >
-                Contact
-              </a>
-            </nav>
-          </div>
-        )}
-      </header>
-
-      <section className="relative overflow-hidden px-5 pb-20 pt-32">
-        <div className="absolute right-[-120px] top-[120px] h-[420px] w-[420px] rounded-full bg-[#12b76a]/20 blur-3xl" />
-        <div className="absolute bottom-[-120px] left-[-120px] h-[360px] w-[360px] rounded-full bg-[#d9f99d]/45 blur-3xl" />
-
-        <div className="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
-          <div>
-            <p className="mb-6 inline-flex rounded-full border border-[#12b76a]/20 bg-white px-4 py-2 text-[11px] font-bold tracking-[0.2em] text-[#099250] shadow-sm">
-              OUR H.L.D.S · 1인 가구 라이프스타일 스타트업
-            </p>
-
-            <h1 className="max-w-4xl text-[40px] font-bold leading-[1.12] tracking-[-0.055em] md:text-[72px]">
-              혼자 사는 삶을
-              <br />
-              더 편리하고,
-              <br />
-              더 감각적으로.
-            </h1>
-
-            <p className="mt-7 max-w-xl text-[16px] leading-8 text-black/55">
-              OUR H.L.D.S는 라이프스타일 커머스, 커뮤니티,
-              온라인 광고·마케팅, AI 검색 기술을 기반으로
-              사람과 정보, 브랜드를 연결하는 다양한
-              디지털 서비스를 만들어갑니다.
-            </p>
-
-            <div className="mt-9 flex flex-wrap gap-3">
-              <a
-                href="/business"
-                className="rounded-full bg-[#111] px-6 py-3 text-[13px] font-semibold text-white transition hover:-translate-y-0.5"
-              >
-                비즈니스 보기
-              </a>
-              <a
-                href="/pr"
-                className="rounded-full border border-black/10 bg-white px-6 py-3 text-[13px] font-semibold text-black/65 shadow-sm transition hover:-translate-y-0.5 hover:text-black"
-              >
-                PR 보기
-              </a>
+        <div className="identity-content">
+          <h2>
+            일상에서 찾은 질문에
+            <br />
+            <em>서비스로 답합니다.</em>
+          </h2>
+          <p>
+            혼자 사는 이웃들은 한 끼를 어떻게 해결할까? 궁금한 것을 내 말로 물으면 얼마나 쉽게 답을 찾을 수 있을까?
+            아우어에이치엘디에스는 사람들이 매일 마주하는 질문에서 시작합니다.
+          </p>
+          <p>
+            2024년 7월 19일 설립 이후 1인 가구를 위한 커머스와 커뮤니티에서 AI 검색으로 사업을 넓혔습니다.
+            이제 연예Wa닷컴 재창간을 준비하며 디지털 미디어로 영역을 넓혀 갑니다.
+          </p>
+          <Link className="line-link" href="/history">
+            우리의 발자취 <Icon name="diagonal" />
+          </Link>
+        </div>
+      </section>
+      <section className="portfolio-section">
+        <div className="site-wrap">
+          <div className="section-top">
+            <div>
+              <p className="eyebrow">
+                <span /> OUR BRANDS / 02
+              </p>
+              <h2>
+                다섯 개의 브랜드.
+                <br />
+                연결되는 일상.
+              </h2>
             </div>
+            <p className="section-intro">
+              궁금한 것을 검색하고, 이웃과 경험을 나누고, 새로운 소식을 만나는 일. 우리가 운영하거나 준비하는 브랜드를 소개합니다.
+            </p>
           </div>
-
-          <div className="relative">
-            <div className="rounded-[36px] border border-black/10 bg-white p-4 shadow-[0_30px_80px_rgba(0,0,0,0.08)]">
-              <div className="rounded-[28px] bg-[#111] p-6 text-white">
-                <p className="text-[11px] font-bold tracking-[0.24em] text-[#8fffc1]">
-                  OUR ECOSYSTEM
-                </p>
-
-                <div className="mt-8 grid gap-4">
-                  {brands.map(([name, desc]) => (
-                    <a
-                      key={name}
-                      href="/business"
-                      className="rounded-3xl border border-white/10 bg-white/[0.06] p-5 transition hover:bg-white/[0.1]"
-                    >
-                      <h3 className="text-[28px] font-bold tracking-[-0.05em]">
-                        {name}
-                      </h3>
-                      <p className="mt-2 text-[14px] text-white/55">
-                        {desc}
-                      </p>
-                    </a>
-                  ))}
+          <div className="brand-grid">
+            {brands.map((b, i) => (
+              <Link
+                key={b.name}
+                className={"brand-tile " + b.style}
+                href={b.href}
+                target={b.href.startsWith("https") ? "_blank" : undefined}
+                rel={b.href.startsWith("https") ? "noopener noreferrer" : undefined}
+                aria-label={[b.kr, b.status, b.href.startsWith("https") ? "서비스 방문 (새 창)" : "사업 소개"].filter(Boolean).join(" ")}
+              >
+                <div className="brand-visual">
+                  <span className="brand-tag">{b.tag}</span>
+                  <span className="brand-index">0{i + 1}</span>
+                  <div className="brand-logo">
+                    <Image
+                      src={b.image}
+                      alt=""
+                      fill
+                      unoptimized
+                      sizes="(max-width: 760px) 78vw, 35vw"
+                      className="object-contain"
+                    />
+                  </div>
+                  <div className="brand-ornament" aria-hidden="true" />
+                </div>
+                <div className="brand-body">
+                  <p className="brand-kr">
+                    {b.kr}
+                    {b.status && <span className="brand-stage">{b.status}</span>}
+                  </p>
+                  <h3>
+                    {b.name}{b.version && <> <sup>{b.version}</sup></>}
+                  </h3>
+                  <p>{b.desc}</p>
+                  <span className="brand-arrow">
+                    <Icon name="diagonal" />
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+          <Link href="/business" className="line-link">
+            전체 사업 소개 <Icon name="diagonal" />
+          </Link>
+        </div>
+      </section>
+      <BusinessAreas />
+      <section className="technology-section">
+        <div className="site-wrap">
+          <div className="section-top">
+            <div>
+              <p className="eyebrow">
+                <span /> BUILT BY OUR / ENGINEERING
+              </p>
+              <h2>
+                기획에서 운영까지,
+                <br />
+                직접 만드는 기술.
+              </h2>
+            </div>
+            <p className="section-intro">
+              베리덕과 홀로알다의 기획, 개발, 배포와 운영을 직접 맡고 있습니다.
+              베리덕에서는 웹 문서를 수집하고 색인을 만들어 검색 결과의 순서를 정하는 기술까지 자체 개발했습니다.
+            </p>
+          </div>
+          <div className="tech-dashboard">
+            <div className="tech-total">
+              <span>COMBINED CORE DEVELOPMENT</span>
+              <strong>
+                45<small>일</small>
+              </strong>
+              <p>두 플랫폼의 핵심 개발 기간</p>
+            </div>
+            <div className="tech-breakdown">
+              <div className="tech-metrics">
+                <div>
+                  <p>BERIDUK 4.0</p>
+                  <strong>
+                    8<small>일</small>
+                  </strong>
+                  <span>핵심 개발</span>
+                </div>
+                <div>
+                  <p>HOLOALDA 2.0</p>
+                  <strong>
+                    37<small>일</small>
+                  </strong>
+                  <span>핵심 개발</span>
                 </div>
               </div>
+              <div className="tech-bar" role="img" aria-label="45일 중 베리덕 8일, 홀로알다 37일">
+                <span />
+                <span />
+              </div>
+              <div className="tech-legend">
+                <span>
+                  <i />
+                  BERIDUK 4.0
+                </span>
+                <span>
+                  <i />
+                  HOLOALDA 2.0
+                </span>
+              </div>
             </div>
-
-            <div className="absolute -bottom-5 -left-5 rounded-3xl border border-black/10 bg-white px-5 py-4 shadow-xl">
-              <p className="text-[11px] font-bold text-black/40">
-                BUSINESS AREA
-              </p>
-              <p className="mt-1 text-[14px] font-semibold">
-                기획 · 유통 · 플랫폼 · 광고 · AI 검색
-              </p>
+          </div>
+          <p className="tech-note">
+            회사 자체 집계 기준. 핵심 서비스 구축 이후 오류 수정, 안정화, 운영환경 구성 및 품질 검증 기간은
+            별도입니다.
+          </p>
+          <div className="tech-detail">
+            <div>
+              <Icon name="tech" />
+              <div>
+                <h3>베리덕 자체 검색 엔진</h3>
+                <p>한국어의 띄어쓰기와 조사 차이를 고려해 검색어를 분석하고, 관련 문서의 순서를 정하는 알고리즘을 개발했습니다.</p>
+                <Link className="tech-link" href="/pr#beriduk-update">
+                  검색 기술 소식 <Icon name="arrow" />
+                </Link>
+              </div>
+            </div>
+            <div>
+              <Icon name="globe" />
+              <div>
+                <h3>웹마스터센터</h3>
+                <p>웹사이트 운영자는 사이트 소유권을 확인한 뒤 사이트맵을 제출하고 페이지별 수집과 색인 상태를 확인할 수 있습니다.</p>
+                <a className="tech-link" href="https://www.beriduk.com/webmaster" target="_blank" rel="noopener noreferrer">
+                  웹마스터센터 방문 <Icon name="diagonal" />
+                </a>
+              </div>
+            </div>
+            <div>
+              <Icon name="file" />
+              <div>
+                <h3>자체 소프트웨어 기술자산</h3>
+                <p>2026년 12월 11일 베리덕 4.0과 홀로알다 2.0의 프로그램 저작권 등록 신청이 접수됐습니다.</p>
+                <Link className="tech-link" href="/ir">
+                  기업 소개와 IR 자료 <Icon name="arrow" />
+                </Link>
+              </div>
+            </div>
+            <div>
+              <Icon name="network" />
+              <div>
+                <h3>AI EXECUTIVE OFFICE</h3>
+                <p>대표와 AI 경영진이 기술, 전략, 행정 업무를 함께 검토할 수 있도록 사내 통합 경영시스템을 직접 개발해 운영하고 있습니다.</p>
+                <Link className="tech-link" href="/ceo#executives">
+                  AI 경영진 소개 <Icon name="arrow" />
+                </Link>
+              </div>
             </div>
           </div>
         </div>
       </section>
-
-      <section className="px-5 py-20">
-        <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {businessAreas.map((item) => (
-            <div
-              key={item.title}
-              className="rounded-[28px] border border-black/10 bg-white p-6 shadow-sm transition hover:-translate-y-1"
-            >
-              <div className="mb-5 h-2 w-10 rounded-full bg-[#12b76a]" />
-
-              <p className="text-[20px] font-bold tracking-[-0.04em]">
-                {item.title}
+      <LeadershipSection />
+      <section className="news-section">
+        <div className="site-wrap">
+          <div className="section-top">
+            <div>
+              <p className="eyebrow">
+                <span /> NEWS &amp; MEDIA / 05
               </p>
-
-              <p className="mt-4 text-[14px] leading-7 text-black/50">
-                {item.desc}
-              </p>
+              <h2>기업 소식과 영상</h2>
+            </div>
+            <Link href="/pr" className="line-link">
+              소식 전체 보기 <Icon name="diagonal" />
+            </Link>
+          </div>
+          <div className="news-layout">
+            <div className="news-video">
+              <BrandFilm />
+            </div>
+            <div className="news-list">
+              <Link href="/pr#beriduk-update">
+                <span>2026.12.29 / TECHNOLOGY</span>
+                <h3>베리덕 자체 검색 엔진 구축과 웹마스터센터 오픈</h3>
+                <p>외부 웹사이트의 수집부터 검색 노출 관리까지 지원합니다.</p>
+                <Icon name="diagonal" />
+              </Link>
+              <Link href="/pr#beriduk-services">
+                <span>2026.12.21 / SERVICE</span>
+                <h3>베리덕 신규 서비스 13종과 음성검색 출시</h3>
+                <p>베리로그, 베리큐, 베리클럽에서 글을 쓰고 지식과 관심사를 나눌 수 있습니다.</p>
+                <Icon name="diagonal" />
+              </Link>
+              <Link href="/pr#press-list">
+                <span>2026.12.14 / PRESS</span>
+                <h3>AI 경영진 선임과 두 플랫폼의 개발 이야기</h3>
+                <p>한국목재신문 · 하이뉴스</p>
+                <Icon name="diagonal" />
+              </Link>
+              <Link href="/pr#holoalda-launch">
+                <span>2026.12.03 / PRESS</span>
+                <h3>홀로알다 2.0 정식 출시</h3>
+                <p>1인 가구의 일상과 소통을 담은 플랫폼 · 경상일보, SWTV</p>
+                <Icon name="diagonal" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="network-section site-wrap">
+        <div className="section-top">
+          <div>
+            <p className="eyebrow">
+              <span /> NETWORK / 06
+            </p>
+            <h2>함께 성장하는 연결.</h2>
+          </div>
+          <p className="section-intro">
+            기업·스타트업 생태계에서 이어온 네트워크. 관계별 세부 정보는 기업 네트워크에서 확인할 수 있습니다.
+          </p>
+        </div>
+        <div className="network-logos">
+          {partners.map(([n, alt]) => (
+            <div key={n}>
+              <Image
+                src={"/images/partners/" + n + "-v2.png"}
+                alt={alt}
+                width={220}
+                height={120}
+                unoptimized
+                loading="eager"
+                className="object-contain"
+              />
             </div>
           ))}
         </div>
+        <Link href="/partners" className="line-link">
+          기업 네트워크 <Icon name="diagonal" />
+        </Link>
       </section>
-
-      <section className="bg-white px-5 py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[0.78fr_1.22fr]">
-          <div>
-            <p className="mb-4 text-[11px] font-bold tracking-[0.28em] text-[#099250]">
-              BRAND FILM
-            </p>
-
-            <h2 className="text-[34px] font-bold leading-tight tracking-[-0.055em] md:text-[54px]">
-              브랜드와 사람을
-              <br />
-              연결하는 이야기.
-            </h2>
-
-            <p className="mt-5 text-[15px] leading-7 text-black/50">
-              OUR H.L.D.S는 콘텐츠, 커뮤니티, 플랫폼을 기반으로 다양한
-              사람과 브랜드를 연결하며 성장하고 있습니다.
-            </p>
-
-            <div className="mt-8 rounded-[24px] border border-black/10 bg-[#f7f8f6] p-5">
-              <p className="text-[12px] font-bold tracking-[0.2em] text-[#099250]">
-                FEATURED VIDEO
-              </p>
-
-              <p className="mt-3 text-[18px] font-bold tracking-[-0.04em] text-black">
-                Viva Republica · Toss
-              </p>
-
-              <p className="mt-2 text-[14px] leading-6 text-black/50">
-                토스 이승건 대표와의 만남 및 스타트업 관련 이야기.
-              </p>
-            </div>
-          </div>
-
-          <div className="overflow-hidden rounded-[32px] border border-black/10 bg-[#f1f4f1] shadow-[0_25px_80px_rgba(0,0,0,0.08)]">
-            <iframe
-              className="aspect-video w-full"
-              src="https://www.youtube.com/embed/i-epdaWM_iA?autoplay=1&mute=1&loop=1&playlist=i-epdaWM_iA&rel=0"
-              title="OUR H.L.D.S Brand Film"
-              allow="autoplay; encrypted-media; picture-in-picture"
-              allowFullScreen
-            />
-          </div>
-        </div>
-      </section>
-
-      <footer className="bg-white px-5 py-12 text-[#111]">
-        <div className="mx-auto max-w-7xl rounded-[32px] border border-black/10 bg-[#f7f8f6] p-7 md:p-10">
-          <div className="grid gap-10 lg:grid-cols-[0.9fr_1.6fr]">
-            <div>
-              <p className="text-[20px] font-bold tracking-[-0.04em]">
-                OUR H.L.D.S
-              </p>
-
-              <p className="mt-1 text-[13px] text-black/45">
-                아우어 에이치엘디에스
-              </p>
-
-              <p className="mt-5 max-w-sm text-[13px] leading-6 text-black/50">
-                제품 기획 / 유통 / 판매 / 플랫폼 / 온라인 광고 & 마케팅 / AI 검색 & 기술
-              </p>
-            </div>
-
-            <div className="grid gap-5 text-[12px] leading-6 text-black/50 md:grid-cols-2">
-              <div>
-                <p className="mb-3 text-[13px] font-bold text-black/80">
-                  Company
-                </p>
-
-                <p>사업자 등록 번호 : 697-36-01404</p>
-                <p>통신판매업 신고번호 : 제 2024-광주동구-0363호</p>
-
-                <p>
-                  사업장 소재지 : 전남광주통합특별시 동구 백서로125번길 34-2 5층
-                  아이27호
-                </p>
-
-                <p>물류 창고 소재지 : 계약 예정</p>
-              </div>
-
-              <div>
-                <p className="mb-3 text-[13px] font-bold text-black/80">
-                  Contact
-                </p>
-
-                <p>비즈니스 문의 : hologadese@naver.com</p>
-                <p>대표번호 : 0507-1350-5806</p>
-                <p>카카오채널 : @ourhlds</p>
-                <p>운영시간 : 평일 AM 09:00 - PM 06:00</p>
-              </div>
-
-              <div className="md:col-span-2">
-                <p className="mb-3 text-[13px] font-bold text-black/80">
-                  Account
-                </p>
-
-                <p>
-                  기업 계좌 1 : 카카오뱅크 3333-31-2546318
-                  [아우어에이치엘디에스]
-                </p>
-
-                <p>
-                  기업 계좌 2 : 국민은행 773901-01-613735
-                  [아우어에이치엘디에스]
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-8 flex flex-col gap-2 border-t border-black/10 pt-6 text-[11px] text-black/35 md:flex-row md:items-center md:justify-between">
-            <p>
-              Copyright © OUR H.L.D.S(아우어 에이치엘디에스) All Rights
-              Reserved.
-            </p>
-            <p>One-person lifestyle company based in Gwangju.</p>
-          </div>
-        </div>
-      </footer>
     </main>
   );
 }
