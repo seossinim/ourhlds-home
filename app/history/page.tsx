@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { enterwaUrl } from "../service-links";
 import Contour from "../components/contour";
 import { beridukNotices } from "../media";
 
@@ -24,7 +24,7 @@ export default function HistoryPage() {
         "12월 11일 AI 경영진 JARVIS · FRIDAY · EDITH 선임",
         "12월 11일 BERIDUK 4.0 · HOLOALDA 2.0 프로그램 저작권 등록 신청·접수 완료",
         "12월 1일 1인 가구 익명 소통 플랫폼 홀로알다 2.0 정식 출시",
-        { text: "12월 연예Wa닷컴 재창간 준비", href: "/pr#enterwa" },
+        { text: "12월 연예Wa닷컴 웹사이트 개편", href: enterwaUrl },
         { text: "11월 29일 베리덕 AI 카메라 검색·나의 보관함 도입 및 쇼핑·동영상·쇼츠 개편", notice: beridukNotices.discovery },
         "10월 차세대 AI 검색 종합 포털 베리덕 4.0 정식 출시",
         "코리아스타트업포럼 10주년 제주 행사 참여",
@@ -122,7 +122,7 @@ export default function HistoryPage() {
 
           <p className="mt-7 max-w-2xl text-[16px] leading-8 text-black/55">
             1인 가구를 위한 홀로 프로젝트에서 출발해 홀로알다와 베리덕을 선보였습니다.
-            자체 검색 엔진을 구축하고, 연예Wa닷컴 재창간을 준비하고 있습니다.
+            베리덕 자체 검색 엔진을 구축하고 연예Wa닷컴 웹사이트를 새롭게 개편했습니다.
           </p>
         </div>
         <nav aria-label="페이지 내 이동" className="section-index">
@@ -198,9 +198,9 @@ export default function HistoryPage() {
                                 공식 공지 <span aria-hidden="true">↗</span>
                               </a>
                             ) : (
-                              <Link className="py-1 text-[#17603d] hover:underline" href={item.href}>
-                                준비 소식 <span aria-hidden="true">→</span>
-                              </Link>
+                              <a className="py-1 text-[#17603d] hover:underline" href={item.href} target="_blank" rel="noopener noreferrer">
+                                연예Wa닷컴 방문 <span aria-hidden="true">↗</span>
+                              </a>
                             )}
                           </div>
                         )}

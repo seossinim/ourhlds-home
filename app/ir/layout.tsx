@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const description =
-  "베리덕 자체 검색 엔진 구축과 연예Wa닷컴 재창간 준비 등 다섯 사업의 현황을 소개합니다. 2026년 온라인 IR 발표 자료와 영상을 확인하세요.";
+  "베리덕 자체 검색 엔진 구축과 연예Wa닷컴 웹사이트 개편 등 다섯 사업의 현황을 소개합니다. 2026년 온라인 IR 발표 자료와 영상을 확인하세요.";
 
 export const metadata: Metadata = {
   title: "기업 정보 · IR",

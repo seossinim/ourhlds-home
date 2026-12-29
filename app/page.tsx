@@ -1,3 +1,4 @@
+import { enterwaUrl } from "./service-links";
 import Link from "next/link";
 import Image from "next/image";
 import BrandFilm from "./components/brand-film";
@@ -32,11 +33,10 @@ const brands = [
     name: "ENTERWA",
     version: "",
     kr: "연예Wa닷컴",
-    status: "재창간 준비 중",
     tag: "DIGITAL MEDIA",
-    desc: "연예와 스포츠 현장의 이야기를 기사와 영상으로 전할 준비를 하고 있습니다.",
+    desc: "스타와 신인의 이야기, 대중문화와 스포츠 현장을 다루는 디지털 미디어입니다.",
     image: "/images/enterwa/logo.svg",
-    href: "/business#enterwa",
+    href: enterwaUrl,
     style: "enterwa",
   },
   {
@@ -135,8 +135,8 @@ export default function Home() {
             아우어에이치엘디에스는 사람들이 매일 마주하는 질문에서 시작합니다.
           </p>
           <p>
-            2024년 7월 19일 설립 이후 1인 가구를 위한 커머스와 커뮤니티에서 AI 검색으로 사업을 넓혔습니다.
-            이제 연예Wa닷컴 재창간을 준비하며 디지털 미디어로 영역을 넓혀 갑니다.
+            2024년 7월 19일 설립 이후 1인 가구를 위한 커머스와 커뮤니티에서 베리덕의 AI 검색,
+            연예Wa닷컴의 디지털 미디어까지 사업을 넓혔습니다.
           </p>
           <Link className="line-link" href="/history">
             우리의 발자취 <Icon name="diagonal" />

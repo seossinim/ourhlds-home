@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import Contour from "../components/contour";
 import { Icon } from "../components/icons";
@@ -56,7 +55,7 @@ export default function BusinessPage() {
                   {b.status && <strong>{b.status}</strong>}
                 </p>
                 <h2 className="biz-name">
-                  {b.id !== "enterwa" && <span aria-hidden="true" className={"biz-symbol sym-" + b.id} />}
+                  <span aria-hidden="true" className={"biz-symbol sym-" + b.id} />
                   <span>
                     {b.name}
                     {b.version && <small> {b.version}</small>}
@@ -88,22 +87,7 @@ export default function BusinessPage() {
                   </div>
                 )}
               </div>
-              {b.slides ? (
-                <Gallery brand={b.name} slides={b.slides} first={i === 0} />
-              ) : (
-                <div className="wa-edition">
-                  <div className="wa-rules">
-                    <span>ENTERTAINMENT</span>
-                    <span>SPORTS</span>
-                    <span>CULTURE</span>
-                  </div>
-                  <Image width={628} height={214} src="/images/enterwa/logo.svg" alt="연예Wa닷컴" unoptimized />
-                  <div className="wa-rule-bottom">
-                    <span>ENTERWA.COM</span>
-                    <span>재창간 준비 중</span>
-                  </div>
-                </div>
-              )}
+              <Gallery brand={b.name} slides={b.slides} first={i === 0} />
             </article>
           ))}
         </div>
@@ -171,7 +155,7 @@ export default function BusinessPage() {
               ["Content IP", "대표 IP와 브랜드 콘텐츠 제작"],
               ["Marketing Platform", "소상공인·초기 브랜드 광고 플랫폼"],
               ["AI Search & Technology", "베리덕 자체 검색 엔진과 웹마스터센터 운영"],
-              ["Digital Media", "연예Wa닷컴 재창간과 Wa TV 준비"],
+              ["Digital Media", "연예Wa닷컴 · 우리는 ING · Wa TV"],
             ].map(([title, desc]) => (
               <div key={title} className="rounded-[26px] border border-white/10 bg-white/[0.05] p-6">
                 <p className="text-[18px] font-bold tracking-[-0.04em]">{title}</p>

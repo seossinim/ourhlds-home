@@ -1,3 +1,4 @@
+import { enterwaUrl } from "../service-links";
 import type { Slide } from "./gallery";
 
 export type Brand = {
@@ -10,10 +11,10 @@ export type Brand = {
   desc: string;
   points: string[];
   links?: [string, string][];
-  slides?: Slide[];
+  slides: Slide[];
 };
-function screens(folder: string, entries: [string, string, string][]) {
-  return entries.map(([file, label, alt]) => ({ src: "/images/" + folder + "/" + file, label, alt }));
+function screens(folder: string, entries: [string, string, string, Slide["kind"]?][]) {
+  return entries.map(([file, label, alt, kind]) => ({ src: "/images/" + folder + "/" + file, label, alt, kind }));
 }
 export const brands: Brand[] = [
   {
@@ -64,21 +65,26 @@ export const brands: Brand[] = [
       ["2.png", "홀로알다 홈", "1인 가구 익명 소통 플랫폼 홀로알다 2.0의 첫 화면"],
       ["3.png", "혼삶 생활 도우미", "혼자 사는 사람을 위한 AI 생활 도우미"],
       ["4.png", "으니와 예니", "홀로알다 AI 캐릭터 으니와 예니"],
-      ["1.png", "브랜드 로고", "홀로알다 공식 로고"],
+      ["full-logo.webp", "브랜드 로고", "홀로알다 공식 로고 · 1인 가구 익명 소통 플랫폼", "wordmark"],
     ]),
   },
   {
     id: "enterwa",
     name: "연예Wa닷컴",
     type: "Digital Media",
-    status: "재창간 준비 중",
-    title: "무대 위의 순간과 그 너머의 이야기.",
-    desc: "연예Wa닷컴은 연예·방송·영화·음악·스포츠 소식을 전하는 디지털 미디어 브랜드입니다. 기사와 영상으로 대중문화의 다양한 이야기를 전하기 위해 새 지면과 영상 채널 Wa TV를 준비하고 있습니다.",
-    points: ["연예·대중문화 뉴스", "스포츠 소식", "Wa TV", "숏폼·카드뉴스"],
+    title: "빛나는 사람도, 빛나기 전의 사람도.",
+    desc: "연예Wa닷컴은 방송과 영화, 음악, 문화, 스포츠를 다루는 디지털 미디어입니다. 스타의 무대 뒤 이야기부터 ‘우리는 ING’를 통해 만나는 신인의 첫 도전까지, 사람과 이야기에 주목합니다.",
+    points: ["연예·스포츠 뉴스", "우리는 ING", "Wa TV", "기사 제보·보도자료"],
     links: [
-      ["재창간 소식", "/pr#enterwa"],
+      ["연예Wa닷컴 방문", enterwaUrl],
       ["미디어 협력 문의", "/contact"],
     ],
+    slides: screens("enterwa", [
+      ["home.jpg", "연예Wa닷컴 메인", "연예Wa닷컴 첫 화면과 분야별 메뉴"],
+      ["ing.jpg", "우리는 ING", "자신의 이야기나 응원하는 사람을 소개하는 우리는 ING"],
+      ["values.jpg", "미디어 소개", "스타와 신인을 함께 조명하는 연예Wa닷컴의 편집 방향"],
+      ["tip.jpg", "기사 제보", "현장 사진과 소식을 전달할 수 있는 연예Wa닷컴 기사 제보 화면"],
+    ]),
   },
   {
     id: "1our",
