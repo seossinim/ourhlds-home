@@ -1,3 +1,4 @@
+import { enterwaDevelopment } from "../development";
 import { enterwaUrl } from "../service-links";
 import Link from "next/link";
 import Contour from "../components/contour";
@@ -320,13 +321,23 @@ export default function PRPage() {
         <div>
           <div>
             <span className="update-date">2026.12 · MEDIA</span>
-            <h2>연예Wa닷컴</h2>
+            <h2>연예Wa닷컴 웹사이트 개편</h2>
           </div>
           <div>
             <p>
               연예Wa닷컴은 대중문화와 스포츠 현장을 다루는 디지털 미디어입니다.
               ‘우리는 ING’에서는 꿈을 향해 도전하는 자신의 이야기를 보내거나 응원하는 사람을 추천할 수 있습니다.
             </p>
+            <dl className="enterwa-milestones">
+              <div>
+                <dt>{enterwaDevelopment.period}</dt>
+                <dd>웹사이트 핵심 기능 개발 · {enterwaDevelopment.days}일</dd>
+              </div>
+              <div>
+                <dt>{enterwaDevelopment.applicationDate}</dt>
+                <dd>{enterwaDevelopment.application} · {enterwaDevelopment.agency}</dd>
+              </div>
+            </dl>
             <a className="line-link" href={enterwaUrl} target="_blank" rel="noopener noreferrer">
               연예Wa닷컴 방문 <span aria-hidden="true">↗</span>
             </a>

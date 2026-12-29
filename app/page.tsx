@@ -1,3 +1,4 @@
+import { coreDevelopment, enterwaDevelopment, totalDays } from "./development";
 import { enterwaUrl } from "./service-links";
 import Link from "next/link";
 import Image from "next/image";
@@ -207,7 +208,7 @@ export default function Home() {
         </div>
       </section>
       <BusinessAreas />
-      <section className="technology-section">
+      <section id="technology" className="technology-section">
         <div className="site-wrap">
           <div className="section-top">
             <div>
@@ -221,7 +222,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="section-intro">
-              베리덕과 홀로알다의 기획, 개발, 배포와 운영을 직접 맡고 있습니다.
+              베리덕과 홀로알다, 연예Wa닷컴의 핵심 기능을 직접 개발했습니다.
               베리덕에서는 웹 문서를 수집하고 색인을 만들어 검색 결과의 순서를 정하는 기술까지 자체 개발했습니다.
             </p>
           </div>
@@ -229,46 +230,34 @@ export default function Home() {
             <div className="tech-total">
               <span>COMBINED CORE DEVELOPMENT</span>
               <strong>
-                45<small>일</small>
+                {totalDays}<small>일</small>
               </strong>
-              <p>두 플랫폼의 핵심 개발 기간</p>
+              <p>세 서비스의 핵심 개발 기간 합계</p>
             </div>
             <div className="tech-breakdown">
               <div className="tech-metrics">
-                <div>
-                  <p>BERIDUK 4.0</p>
-                  <strong>
-                    8<small>일</small>
-                  </strong>
-                  <span>핵심 개발</span>
-                </div>
-                <div>
-                  <p>HOLOALDA 2.0</p>
-                  <strong>
-                    37<small>일</small>
-                  </strong>
-                  <span>핵심 개발</span>
-                </div>
+                {coreDevelopment.map(({ name, days, color }) => (
+                  <div key={name}>
+                    <p><i aria-hidden="true" style={{ backgroundColor: color }} />{name}</p>
+                    <strong>
+                      {days}<small>일</small>
+                    </strong>
+                  </div>
+                ))}
               </div>
-              <div className="tech-bar" role="img" aria-label="45일 중 베리덕 8일, 홀로알다 37일">
-                <span />
-                <span />
-              </div>
-              <div className="tech-legend">
-                <span>
-                  <i />
-                  BERIDUK 4.0
-                </span>
-                <span>
-                  <i />
-                  HOLOALDA 2.0
-                </span>
+              <div
+                className="tech-bar"
+                role="img"
+                aria-label={coreDevelopment.map(({ name, days }) => `${name} ${days}일`).join(", ")}
+              >
+                {coreDevelopment.map(({ name, days, color }) => (
+                  <span key={name} style={{ flex: days, backgroundColor: color }} />
+                ))}
               </div>
             </div>
           </div>
           <p className="tech-note">
-            회사 자체 집계 기준. 핵심 서비스 구축 이후 오류 수정, 안정화, 운영환경 구성 및 품질 검증 기간은
-            별도입니다.
+            회사 자체 집계로, 서비스별 핵심 개발 일수를 합산했습니다. 이후 오류 수정, 안정화, 운영 환경 구성과 품질 검증 기간은 제외했습니다.
           </p>
           <div className="tech-detail">
             <div>
@@ -294,8 +283,17 @@ export default function Home() {
             <div>
               <Icon name="file" />
               <div>
-                <h3>자체 소프트웨어 기술자산</h3>
-                <p>2026년 12월 11일 베리덕 4.0과 홀로알다 2.0의 프로그램 저작권 등록 신청이 접수됐습니다.</p>
+                <h3>프로그램 저작권 등록 일정</h3>
+                <dl className="tech-filing">
+                  <div>
+                    <dt>2026년 {enterwaDevelopment.applicationDate} · {enterwaDevelopment.agency}</dt>
+                    <dd>{enterwaDevelopment.application}</dd>
+                  </div>
+                  <div>
+                    <dt>2026년 12월 11일</dt>
+                    <dd>베리덕 4.0 · 홀로알다 2.0 프로그램 저작권 등록 신청 접수</dd>
+                  </div>
+                </dl>
                 <Link className="tech-link" href="/ir">
                   기업 소개와 IR 자료 <Icon name="arrow" />
                 </Link>

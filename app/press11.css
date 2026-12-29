@@ -143,6 +143,35 @@
 .inner-pr #enterwa {
   background: #e9f1e9;
 }
+.enterwa-milestones {
+  margin-top: 20px;
+  border-block: 1px solid #20493629;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #20372a;
+}
+.enterwa-milestones > div {
+  display: grid;
+  grid-template-columns: 105px 1fr;
+  gap: 12px;
+  padding-block: 12px;
+}
+.enterwa-milestones > div + div {
+  border-top: 1px solid #2049361c;
+}
+.enterwa-milestones dt {
+  font-weight: 650;
+  color: #23613e;
+}
+@media (max-width: 520px) {
+  .enterwa-milestones > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .enterwa-milestones dt {
+    font-size: 12px;
+  }
+}
 .inner-pr > section.company-update:not(:first-child) h2 {
   margin-top: 10px;
   font-size: clamp(24px, 2.35vw, 35px);
