@@ -283,15 +283,16 @@ export default function Home() {
             <div>
               <Icon name="file" />
               <div>
-                <h3>프로그램 저작권 등록 일정</h3>
+                <h3>프로그램 저작권 등록</h3>
+                <p>{enterwaDevelopment.agency} · 등록 신청</p>
                 <dl className="tech-filing">
                   <div>
-                    <dt>2026년 {enterwaDevelopment.applicationDate} · {enterwaDevelopment.agency}</dt>
-                    <dd>{enterwaDevelopment.application}</dd>
+                    <dt>2026년 {enterwaDevelopment.applicationDate}</dt>
+                    <dd>{enterwaDevelopment.name}</dd>
                   </div>
                   <div>
                     <dt>2026년 12월 11일</dt>
-                    <dd>베리덕 4.0 · 홀로알다 2.0 프로그램 저작권 등록 신청 접수</dd>
+                    <dd>베리덕 4.0 · 홀로알다 2.0</dd>
                   </div>
                 </dl>
                 <Link className="tech-link" href="/ir">
