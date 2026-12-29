@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const description =
-  "홀로 프로젝트부터 홀로알다 2.0 출시, 베리덕 자체 검색 엔진 구축과 연예Wa닷컴 재창간 준비까지 아우어에이치엘디에스의 발자취를 소개합니다.";
+  "홀로 프로젝트부터 홀로알다 2.0 출시, 베리덕 자체 검색 엔진 구축과 연예Wa닷컴 웹사이트 개편까지 아우어에이치엘디에스의 발자취를 소개합니다.";
 
 export const metadata: Metadata = {
   title: "기업 연혁",

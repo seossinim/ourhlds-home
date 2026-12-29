@@ -58,9 +58,9 @@ const areas = [
     en: "Digital Media & Press",
     icon: "file",
     href: "/business#enterwa",
-    desc: "연예Wa닷컴의 재창간을 준비합니다.",
+    desc: "연예Wa닷컴에서 대중문화와 스포츠를 다룹니다.",
     detail:
-      "연예, 방송, 영화, 음악과 스포츠 소식을 기사와 영상으로 전하기 위해 디지털 뉴스 플랫폼과 Wa TV를 준비하고 있습니다.",
+      "스타의 이야기부터 무대에 첫발을 내딛는 사람들의 도전까지, ‘우리는 ING’와 영상 채널 Wa TV를 통해 다양한 목소리를 담습니다.",
   },
 ] as const;
 export default function BusinessAreas() {

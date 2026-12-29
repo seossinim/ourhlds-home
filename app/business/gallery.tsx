@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState, type TouchEvent } from "react";
 import { Icon } from "../components/icons";
 
-export type Slide = { src: string; label: string; alt: string };
+export type Slide = { src: string; label: string; alt: string; kind?: "wordmark" };
 
 export default function Gallery({ brand, slides, first }: { brand: string; slides: Slide[]; first: boolean }) {
   const [index, setIndex] = useState(0);
@@ -88,6 +88,7 @@ export default function Gallery({ brand, slides, first }: { brand: string; slide
           key={active.src}
           src={active.src}
           className="showcase-screen"
+          data-kind={active.kind}
           alt={active.alt}
           fill
           sizes="(max-width: 920px) 90vw, (max-width: 1440px) 50vw, 680px"
@@ -120,7 +121,7 @@ export default function Gallery({ brand, slides, first }: { brand: string; slide
             aria-pressed={i === index}
             onClick={() => setIndex(i)}
           >
-            <Image src={s.src} alt="" fill sizes="(max-width: 640px) 20vw, 144px" />
+            <Image src={s.src} data-kind={s.kind} alt="" fill sizes="(max-width: 640px) 20vw, 144px" />
           </button>
         ))}
       </div>
@@ -145,7 +146,7 @@ export default function Gallery({ brand, slides, first }: { brand: string; slide
               </button>
             </div>
             <div className="showcase-full-image" {...touch}>
-              <Image key={active.src} src={active.src} alt={active.alt} fill sizes="100vw" unoptimized />
+              <Image key={active.src} src={active.src} alt={active.alt} data-kind={active.kind} fill sizes="100vw" unoptimized />
             </div>
             <div className="showcase-caption">
               <span aria-live="polite" aria-atomic="true">

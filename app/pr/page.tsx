@@ -1,3 +1,4 @@
+import { enterwaUrl } from "../service-links";
 import Link from "next/link";
 import Contour from "../components/contour";
 import VideoPlayer from "../components/video-player";
@@ -226,7 +227,7 @@ export default function PRPage() {
           </h1>
 
           <p className="mt-7 max-w-2xl text-[16px] leading-8 text-black/55">
-            베리덕과 홀로알다의 새로운 기능, 브랜드 영상, 연예Wa닷컴 재창간 준비 소식과 주요 언론 보도를 만나보세요.
+            베리덕과 홀로알다의 새로운 기능, 브랜드 영상, 연예Wa닷컴 소개와 주요 언론 보도를 만나보세요.
           </p>
         </div>
         <nav aria-label="페이지 내 이동" className="section-index">
@@ -319,16 +320,16 @@ export default function PRPage() {
         <div>
           <div>
             <span className="update-date">2026.12 · MEDIA</span>
-            <h2>연예Wa닷컴 재창간 준비</h2>
+            <h2>연예Wa닷컴</h2>
           </div>
           <div>
             <p>
-              아우어에이치엘디에스가 연예Wa닷컴의 재창간을 준비하고 있습니다. 과거 기사를 정리하고,
-              연예·스포츠 소식과 영상 콘텐츠를 함께 볼 수 있도록 사이트를 새롭게 구성하고 있습니다.
+              연예Wa닷컴은 대중문화와 스포츠 현장을 다루는 디지털 미디어입니다.
+              ‘우리는 ING’에서는 꿈을 향해 도전하는 자신의 이야기를 보내거나 응원하는 사람을 추천할 수 있습니다.
             </p>
-            <Link className="line-link" href="/business#enterwa">
-              연예Wa닷컴 소개 <span aria-hidden="true">→</span>
-            </Link>
+            <a className="line-link" href={enterwaUrl} target="_blank" rel="noopener noreferrer">
+              연예Wa닷컴 방문 <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
       </section>

@@ -36,12 +36,6 @@
   height: 5px;
   background: #658678;
 }
-.home-page .enterwa .brand-stage {
-  color: #935116;
-}
-.home-page .enterwa .brand-stage::before {
-  background: #e98417;
-}
 .home-page .brand-body > p:last-of-type {
   text-wrap: pretty;
   margin-top: 10px;
