@@ -20,7 +20,7 @@ export default function HistoryPage() {
       items: [
         `${enterwaDevelopment.applicationDate} ${enterwaDevelopment.application} · ${enterwaDevelopment.agency}`,
         {
-          text: `${enterwaDevelopment.period} 연예Wa닷컴 웹사이트 개편 · 핵심 개발 ${enterwaDevelopment.days}일`,
+          text: `${enterwaDevelopment.period} ${enterwaDevelopment.title} · 핵심 개발 ${enterwaDevelopment.days}일`,
           href: enterwaUrl,
         },
         { text: "12월 29일 베리덕 자체 검색 엔진·검색 알고리즘 구축 및 웹마스터센터 정식 오픈", notice: beridukNotices.search },
@@ -127,7 +127,7 @@ export default function HistoryPage() {
 
           <p className="mt-7 max-w-2xl text-[16px] leading-8 text-black/55">
             1인 가구를 위한 홀로 프로젝트에서 출발해 홀로알다와 베리덕을 선보였습니다.
-            베리덕 자체 검색 엔진을 구축하고 연예Wa닷컴 웹사이트를 새롭게 개편했습니다.
+            베리덕 검색 엔진과 연예Wa닷컴 통합 뉴스룸 시스템도 자체 개발했습니다.
           </p>
         </div>
         <nav aria-label="페이지 내 이동" className="section-index">
