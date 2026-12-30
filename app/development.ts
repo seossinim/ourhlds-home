@@ -1,6 +1,7 @@
 // Core development only. Operational setup, QA and migration are excluded.
 export const enterwaDevelopment = {
   name: "연예Wa닷컴",
+  title: "연예Wa닷컴 통합 뉴스룸 시스템 자체 개발",
   days: 5,
   color: "#ffbc7c",
   period: "12월 25~29일",

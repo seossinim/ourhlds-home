@@ -325,17 +325,17 @@ export default function PRPage() {
         <div>
           <div>
             <span className="update-date">2026.12 · MEDIA</span>
-            <h2>연예Wa닷컴 웹사이트 개편</h2>
+            <h2>{enterwaDevelopment.title}</h2>
           </div>
           <div>
             <p>
-              연예Wa닷컴은 대중문화와 스포츠 현장을 다루는 디지털 미디어입니다.
-              ‘우리는 ING’에서는 꿈을 향해 도전하는 자신의 이야기를 보내거나 응원하는 사람을 추천할 수 있습니다.
+              기사 작성부터 편집·검수·발행까지 전 과정을 하나의 시스템에 담았습니다.
+              기자 관리와 멀티미디어 콘텐츠 제작, SNS 배포까지 한곳에서 처리할 수 있도록 설계했습니다.
             </p>
             <dl className="enterwa-milestones">
               <div>
                 <dt>{enterwaDevelopment.period}</dt>
-                <dd>웹사이트 핵심 기능 개발 · {enterwaDevelopment.days}일</dd>
+                <dd>통합 뉴스룸 핵심 시스템 개발 · {enterwaDevelopment.days}일</dd>
               </div>
               <div>
                 <dt>{enterwaDevelopment.applicationDate}</dt>
