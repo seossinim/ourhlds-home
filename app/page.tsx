@@ -1,4 +1,5 @@
 import { coreDevelopment, enterwaDevelopment, totalDays } from "./development";
+import { beridukUpdatePress } from "./media";
 import { enterwaUrl } from "./service-links";
 import Link from "next/link";
 import Image from "next/image";
@@ -314,7 +315,7 @@ export default function Home() {
         </div>
       </section>
       <LeadershipSection />
-      <section className="news-section">
+      <section id="news" className="news-section">
         <div className="site-wrap">
           <div className="section-top">
             <div>
@@ -332,19 +333,15 @@ export default function Home() {
               <BrandFilm />
             </div>
             <div className="news-list">
-              <Link href="/pr#beriduk-update">
-                <span>2026.12.29 / TECHNOLOGY</span>
-                <h3>베리덕 자체 검색 엔진 구축과 웹마스터센터 오픈</h3>
-                <p>외부 웹사이트의 수집부터 검색 노출 관리까지 지원합니다.</p>
-                <Icon name="diagonal" />
-              </Link>
-              <Link href="/pr#beriduk-services">
-                <span>2026.12.21 / SERVICE</span>
-                <h3>베리덕 신규 서비스 13종과 음성검색 출시</h3>
-                <p>베리로그, 베리큐, 베리클럽에서 글을 쓰고 지식과 관심사를 나눌 수 있습니다.</p>
-                <Icon name="diagonal" />
-              </Link>
-              <Link href="/pr#press-list">
+              {beridukUpdatePress.map((article) => (
+                <a key={article.url} href={article.url} target="_blank" rel="noopener noreferrer">
+                  <span>{article.date} / PRESS</span>
+                  <h3>{article.shortTitle}</h3>
+                  <p>{article.media} · 기사 원문 보기<span className="sr-only"> (새 창)</span></p>
+                  <Icon name="diagonal" />
+                </a>
+              ))}
+              <Link href="/pr#ai-development-coverage">
                 <span>2026.12.14 / PRESS</span>
                 <h3>AI 경영진 선임과 두 플랫폼의 개발 이야기</h3>
                 <p>한국목재신문 · 하이뉴스</p>

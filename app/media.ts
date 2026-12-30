@@ -60,8 +60,32 @@ export const launchPress = [
   },
 ];
 
+export const beridukUpdatePress = [
+  {
+    id: "beriduk-update-coverage",
+    category: "SERVICE",
+    date: "2026.12.30",
+    media: "하이뉴스",
+    title: "아우어에이치엘디에스, AI 검색 포털 '베리덕' 통합 업데이트 마쳐...뉴스·블로그·일정 등 개편",
+    shortTitle: "베리덕 통합 업데이트, 뉴스·블로그·일정 개편",
+    desc: "베리로그는 예약한 글이 공개될 때 구독자에게 알림을 보냅니다. 베리데이에서는 반복 일정의 완료 여부를 회차별로 기록할 수 있습니다.",
+    url: "https://www.hinews.co.kr/view.php?ud=2026123013080336259284fa285d_48",
+  },
+  {
+    id: "beriduk-search-coverage",
+    category: "TECHNOLOGY",
+    date: "2026.12.30",
+    media: "경상일보",
+    title: "아우어에이치엘디에스, 베리덕 자체 검색 엔진 구축… 웹마스터센터 개설",
+    shortTitle: "베리덕 자체 검색 엔진 구축과 웹마스터센터 개설",
+    desc: "베리덕은 띄어쓰기나 조사가 달라도 관련 문서를 찾습니다. 사이트 운영자는 웹마스터센터에서 페이지별 수집 결과와 검색 노출 여부를 확인할 수 있습니다.",
+    url: "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076483",
+  },
+];
+
 export const decemberCoverage = [
   {
+    id: "ai-development-coverage",
     category: "TECHNOLOGY",
     date: "2026.12.14",
     media: "하이뉴스",

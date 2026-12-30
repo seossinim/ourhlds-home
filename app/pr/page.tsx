@@ -3,7 +3,7 @@ import { enterwaUrl } from "../service-links";
 import Link from "next/link";
 import Contour from "../components/contour";
 import VideoPlayer from "../components/video-player";
-import { beriFilm, beridukNotices, decemberCoverage, holoFilm, launchPress } from "../media";
+import { beriFilm, beridukNotices, beridukUpdatePress, decemberCoverage, holoFilm, launchPress } from "../media";
 import BrandFilm from "../components/brand-film";
 
 export default function PRPage() {
@@ -49,6 +49,7 @@ export default function PRPage() {
   ];
 
   const pressList = [
+    ...beridukUpdatePress,
     ...decemberCoverage,
     { ...launchPress[0], id: "holoalda-coverage" },
     ...launchPress.slice(1),
@@ -272,6 +273,9 @@ export default function PRPage() {
               </a>
               <a href="https://blog.naver.com/beriduk/224535634656" target="_blank" rel="noopener noreferrer">
                 베리덕 블로그 <span aria-hidden="true">↗</span>
+              </a>
+              <a href={`#${beridukUpdatePress[0].id}`}>
+                관련 보도 {beridukUpdatePress.length}건 <span aria-hidden="true">↓</span>
               </a>
             </div>
           </div>
