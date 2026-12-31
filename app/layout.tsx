@@ -19,12 +19,14 @@ const manrope = localFont({
   display: "swap",
   variable: "--font-en",
 });
+const description =
+  "아우어에이치엘디에스의 차세대 AI 검색 종합 포털 베리덕, 홀로알다, 연예Wa닷컴, 원아우어와 광고·마케팅·IT 개발 통합 플랫폼 아우어 시그널을 소개합니다.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://ourhlds.com"),
   title: { default: "아우어에이치엘디에스 | OUR H.L.D.S", template: "%s | OUR H.L.D.S" },
   alternates: { canonical: "/" },
-  description:
-    "차세대 AI 검색 종합 포털 베리덕과 홀로알다, 연예Wa닷컴, 원아우어, 아우어 시그널을 통해 사람과 정보, 브랜드를 잇는 아우어에이치엘디에스입니다.",
+  description,
 
   keywords: [
     "아우어에이치엘디에스",
@@ -33,6 +35,9 @@ export const metadata: Metadata = {
     "스타트업",
     "라이프스타일",
     "OUR SIGNAL",
+    "아우어 시그널",
+    "광고·마케팅·IT 개발 통합 플랫폼",
+    "AI 솔루션",
     "홀로알다",
     "1OUR",
     "온라인 광고",
@@ -57,7 +62,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title: "아우어에이치엘디에스 | OUR H.L.D.S",
-    description: "AI 검색과 커뮤니티, 디지털 미디어, 커머스, 광고를 연결하는 아우어에이치엘디에스",
+    description,
     url: "https://ourhlds.com",
     siteName: "아우어에이치엘디에스",
     locale: "ko_KR",
@@ -76,7 +81,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "아우어에이치엘디에스 | OUR H.L.D.S",
-    description: "AI 검색과 커뮤니티, 디지털 미디어, 커머스, 광고를 연결하는 아우어에이치엘디에스",
+    description,
     images: ["/og-image.png"],
   },
 
