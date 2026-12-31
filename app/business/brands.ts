@@ -10,7 +10,6 @@ export type Brand = {
   title: string;
   desc: string;
   roles?: [role: string, responsibility: string][];
-  availability?: string;
   points: string[];
   links?: [string, string][];
   slides: Slide[];
@@ -114,7 +113,6 @@ export const brands: Brand[] = [
       ["운영사", "광고 기획과 콘텐츠 제작, 웹 개발을 직접 맡습니다. 의뢰가 몰리면 가입 후 승인을 받은 마케터에게 업무를 나눠 배정합니다."],
       ["마케터", "배정받은 업무를 수락하고 작업물을 제출합니다. 광고주가 결과물을 승인하면 해당 작업이 정산 대상이 됩니다."],
     ],
-    availability: "마케터 가입과 정산금 출금 신청 기능은 현재 준비 중입니다.",
     points: ["광고·개발 의뢰", "AI 기반 분석", "마케터 업무 배정", "검수 및 정산"],
     links: [["아우어 시그널 방문", ourSignalUrl]],
     slides: screens("oursignal", [
