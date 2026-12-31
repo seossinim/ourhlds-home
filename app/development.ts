@@ -14,6 +14,7 @@ export const coreDevelopment = [
   { name: "베리덕 4.0", days: 8, color: "#efa3af" },
   { name: "홀로알다 2.0", days: 37, color: "#b1b5ec" },
   enterwaDevelopment,
+  { name: "AI 오피스", days: 7, color: "#7bd8b1" },
 ];
 
 export const totalDays = coreDevelopment.reduce((total, project) => total + project.days, 0);

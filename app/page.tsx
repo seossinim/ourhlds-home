@@ -219,7 +219,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="section-intro">
-              베리덕과 홀로알다, 연예Wa닷컴의 핵심 기능을 직접 개발했습니다.
+              베리덕과 홀로알다, 연예Wa닷컴, AI 통합 경영시스템의 핵심 기능을 직접 개발했습니다.
               베리덕에서는 웹 문서를 수집하고 색인을 만들어 검색 결과의 순서를 정하는 기술까지 자체 개발했습니다.
             </p>
           </div>
@@ -229,7 +229,7 @@ export default function Home() {
               <strong>
                 {totalDays}<small>일</small>
               </strong>
-              <p>세 서비스의 핵심 개발 기간 합계</p>
+              <p>4개 시스템의 핵심 개발 기간 합계 (약)</p>
             </div>
             <div className="tech-breakdown">
               <div className="tech-metrics">
@@ -237,7 +237,7 @@ export default function Home() {
                   <div key={name}>
                     <p><i aria-hidden="true" style={{ backgroundColor: color }} />{name}</p>
                     <strong>
-                      {days}<small>일</small>
+                      {days}<small>일{ name === "AI 오피스" ? "(약)" : "" }</small>
                     </strong>
                   </div>
                 ))}
@@ -245,7 +245,7 @@ export default function Home() {
               <div
                 className="tech-bar"
                 role="img"
-                aria-label={coreDevelopment.map(({ name, days }) => `${name} ${days}일`).join(", ")}
+                aria-label={coreDevelopment.map(({ name, days }) => `${name} ${name === "AI 오피스" ? "약 " : ""}${days}일`).join(", ")}
               >
                 {coreDevelopment.map(({ name, days, color }) => (
                   <span key={name} style={{ flex: days, backgroundColor: color }} />
@@ -254,7 +254,7 @@ export default function Home() {
             </div>
           </div>
           <p className="tech-note">
-            회사 자체 집계로, 서비스별 핵심 개발 일수를 합산했습니다. 이후 오류 수정, 안정화, 운영 환경 구성과 품질 검증 기간은 제외했습니다.
+            회사 자체 집계로, 서비스별 핵심 개발 일수를 합산했습니다. AI 오피스(AI EXECUTIVE OFFICE)는 초기 핵심 개발 기간 약 7일을 반영했습니다. 이후 오류 수정, 안정화, 운영 환경 구성과 품질 검증 기간은 제외했습니다.
           </p>
           <div className="tech-detail">
             <div>
