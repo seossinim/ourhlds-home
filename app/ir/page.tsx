@@ -7,7 +7,7 @@ export default function IRPage() {
   const youtubeId = "E5ID5dzMq_k";
   const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeId}`;
 
-  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=7ec66f9c";
+  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=31ddf059";
   const irDeckName = "OUR-HLDS-IR-DECK-PRE-SERIES-A-2027.pdf";
 
   const cards = [
@@ -23,7 +23,10 @@ export default function IRPage() {
       "enterwa", "Digital Media", "연예Wa닷컴",
       "대중문화와 스포츠를 다루는 미디어입니다. 기사와 영상으로 스타의 무대 뒤 이야기와 신인의 첫 도전을 전합니다.",
     ],
-    ["1our", "Commerce", "원아우어(1OUR)", "1인 가구에 필요한 생활용품을 기획하고 판매합니다."],
+    [
+      "1our", "Commerce", "원아우어(1OUR)",
+      "작은 주방과 방에 맞는 생활용품을 기획해 스마트스토어에서 판매합니다. 원아우어 매거진과 앰배서더 인터뷰로 1인 가구의 일상을 소개합니다.",
+    ],
     [
       "our-signal", "Marketing", "아우어 시그널",
       "소상공인이 마케터에게 광고를 의뢰하고 진행 상황과 결과를 한곳에서 확인하도록 설계한 플랫폼입니다.",
@@ -150,7 +153,7 @@ export default function IRPage() {
             </h2>
 
             <p className="mt-6 text-[15px] leading-8 text-black/55">
-              공개 자료에는 <a href="#portfolio" className="font-semibold text-[#176b4d] underline">다섯 서비스</a>와 자체 검색 기술, 투자금 활용 계획을 담았습니다.
+              IR 덱에는 <a href="#portfolio" className="font-semibold text-[#176b4d] underline">다섯 서비스</a>의 수익 모델과 자체 검색 기술, 대표 이력, 투자금 활용 계획을 담았습니다.
               영상은 2026년 온라인 IR 당시의 발표 기록입니다.
             </p>
 
@@ -288,7 +291,12 @@ export default function IRPage() {
                 5억 원
               </h2>
               <p className="mt-6 text-[15px] leading-8 text-black/55">
-                투자금은 베리덕 검색 품질과 홀로알다 라운지 개선, 생활 정보와 인물 인터뷰 제작, 생활용품 브랜드 제휴와 광고주 확보에 사용할 계획입니다.
+                개발·콘텐츠 제작·제휴 영업 담당자를 추가로 채용할 계획입니다.
+                베리덕 검색 품질을 개선하고 홀로알다 라운지 기능을 확장하며, 1인 가구를 위한 생활 정보와 인물 인터뷰를 늘립니다.
+              </p>
+              <p className="mt-3 text-[15px] leading-8 text-black/55">
+                생활용품 브랜드와 유료 제휴를 추진하고 신규 광고주를 확보할 계획입니다.
+                캠페인별 성과와 수익성을 분석해 광고주에게 후속 계약을 제안합니다.
               </p>
             </div>
             <div className="rounded-[30px] border border-[#12b76a]/20 bg-[#f1fbf5] p-7">
