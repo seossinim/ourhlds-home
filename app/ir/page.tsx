@@ -7,7 +7,7 @@ export default function IRPage() {
   const youtubeId = "E5ID5dzMq_k";
   const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeId}`;
 
-  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=96957ae3";
+  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=42c81d00";
   const irDeckName = "OUR-HLDS-IR-DECK-PRE-SERIES-A-2027.pdf";
 
   const cards = [
@@ -29,7 +29,7 @@ export default function IRPage() {
     ],
     [
       "our-signal", "Marketing & IT", "아우어 시그널",
-      "광고·마케팅·IT 개발 통합 플랫폼입니다. 광고주와 기업은 콘텐츠 제작, 웹서비스 구축, AI 솔루션 도입을 한곳에서 의뢰할 수 있습니다.",
+      "광고·마케팅·IT 개발 통합 플랫폼입니다. 광고주와 기업은 콘텐츠 제작, 웹서비스 구축, AI·데이터 솔루션 구축을 한곳에서 의뢰할 수 있습니다.",
     ],
   ];
 
