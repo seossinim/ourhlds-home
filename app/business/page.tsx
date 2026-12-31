@@ -29,7 +29,7 @@ export default function BusinessPage() {
           <p className="mt-6">
             궁금한 것을 찾고, 경험을 나누고, 새로운 소식을 만나는 순간.
             <br className="hidden md:block" />
-            OUR H.L.D.S의 검색, 커뮤니티, 미디어, 커머스, 광고 사업을 소개합니다.
+            OUR H.L.D.S의 검색, 커뮤니티, 미디어, 커머스, 광고·마케팅·IT 개발 사업을 소개합니다.
           </p>
         </div>
         <nav aria-label="브랜드 바로가기" className="section-index">
@@ -52,7 +52,6 @@ export default function BusinessPage() {
                 <p className="biz-category">
                   <span>0{i + 1}</span>
                   {b.type}
-                  {b.status && <strong>{b.status}</strong>}
                 </p>
                 <h2 className="biz-name">
                   <span aria-hidden="true" className={"biz-symbol sym-" + b.id} />
@@ -63,21 +62,14 @@ export default function BusinessPage() {
                 </h2>
                 <h3>{b.title}</h3>
                 <p className="biz-desc">{b.desc}</p>
-                {b.roles && (
-                  <dl className="biz-roles">
-                    {b.roles.map(([role, responsibility]) => (
-                      <div key={role}>
-                        <dt>{role}</dt>
-                        <dd>{responsibility}</dd>
-                      </div>
+                {b.process && <p className="biz-desc">{b.process}</p>}
+                {b.points && (
+                  <ul className="biz-points">
+                    {b.points.map((p) => (
+                      <li key={p}>{p}</li>
                     ))}
-                  </dl>
+                  </ul>
                 )}
-                <ul className="biz-points">
-                  {b.points.map((p) => (
-                    <li key={p}>{p}</li>
-                  ))}
-                </ul>
                 {b.links && (
                   <div className="biz-links">
                     {b.links.map(([text, url]) =>
@@ -98,6 +90,23 @@ export default function BusinessPage() {
                 )}
               </div>
               <Gallery brand={b.name} slides={b.slides} first={i === 0} />
+              {b.areas && (
+                <div className="biz-areas">
+                  {b.areas.map(({ title, items }, index) => (
+                    <section key={title}>
+                      <h4>
+                        <span>{String(index + 1).padStart(2, "0")}.</span>{" "}
+                        {title}
+                      </h4>
+                      <ul>
+                        {items.map((item) => (
+                          <li key={item}>{item}</li>
+                        ))}
+                      </ul>
+                    </section>
+                  ))}
+                </div>
+              )}
             </article>
           ))}
         </div>
@@ -163,7 +172,7 @@ export default function BusinessPage() {
               ["Commerce Operation", "스마트스토어와 브랜드 상품 운영"],
               ["Community Building", "1인 가구 커뮤니티와 AI 기반 감정·음성 서비스"],
               ["Content IP", "대표 IP와 브랜드 콘텐츠 제작"],
-              ["Marketing Platform", "소상공인·초기 브랜드 광고 플랫폼"],
+              ["Marketing & IT", "아우어 시그널 · 광고·마케팅·IT 개발 통합 플랫폼"],
               ["AI Search & Technology", "베리덕 자체 검색 엔진과 웹마스터센터 운영"],
               ["Digital Media", "연예Wa닷컴 · 우리는 ING · Wa TV"],
             ].map(([title, desc]) => (

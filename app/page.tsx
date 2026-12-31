@@ -55,9 +55,8 @@ const brands = [
     name: "OUR SIGNAL",
     version: "",
     kr: "아우어 시그널",
-    status: "오픈 준비 중",
-    tag: "DIGITAL MARKETING",
-    desc: "광고주·마케터·운영사를 잇는 플랫폼입니다. 운영사가 광고 의뢰를 직접 수행하고, 의뢰가 몰리면 등록 마케터에게도 업무를 배정합니다.",
+    tag: "MARKETING & IT",
+    desc: "광고·마케팅·IT 개발 통합 플랫폼입니다. 브랜드 홍보부터 웹서비스 구축, AI 도입까지 한곳에서 의뢰할 수 있습니다.",
     image: "/images/oursignal/mark.webp",
     href: ourSignalUrl,
     style: "oursignal",
@@ -92,7 +91,7 @@ export default function Home() {
               <br />
               새로운 가능성을 연결합니다.
             </h2>
-            <p>아우어에이치엘디에스는 AI 검색, 커뮤니티, 커머스와 디지털 미디어로 사람과 정보, 브랜드를 잇습니다.</p>
+            <p>아우어에이치엘디에스는 AI 검색과 커뮤니티, 커머스와 미디어, 광고·마케팅과 IT 개발로 사람과 브랜드를 잇습니다.</p>
             <div className="hero-actions">
               <Link className="hero-cta" href="/business">
                 비즈니스 알아보기 <Icon name="diagonal" />
@@ -138,7 +137,7 @@ export default function Home() {
           </p>
           <p>
             2024년 7월 19일 설립 이후 1인 가구를 위한 커머스와 커뮤니티에서 베리덕의 AI 검색,
-            연예Wa닷컴의 디지털 미디어까지 사업을 넓혔습니다.
+            연예Wa닷컴의 디지털 미디어, 아우어 시그널의 광고·마케팅과 IT 개발까지 사업을 넓혔습니다.
           </p>
           <Link className="line-link" href="/history">
             우리의 발자취 <Icon name="diagonal" />
@@ -159,7 +158,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="section-intro">
-              궁금한 것을 검색하고, 이웃과 경험을 나누고, 새로운 소식을 만나는 일. 우리가 운영하거나 준비하는 브랜드를 소개합니다.
+              궁금한 것을 검색하고 이웃과 경험을 나누는 일부터 비즈니스에 필요한 기술과 마케팅까지, 다섯 브랜드를 소개합니다.
             </p>
           </div>
           <div className="brand-grid">
@@ -170,7 +169,7 @@ export default function Home() {
                 href={b.href}
                 target={b.href.startsWith("https") ? "_blank" : undefined}
                 rel={b.href.startsWith("https") ? "noopener noreferrer" : undefined}
-                aria-label={[b.kr, b.status, b.href.startsWith("https") ? "서비스 방문 (새 창)" : "사업 소개"].filter(Boolean).join(" ")}
+                aria-label={b.kr + (b.href.startsWith("https") ? " 서비스 방문 (새 창)" : " 사업 소개")}
               >
                 <div className="brand-visual">
                   <span className="brand-tag">{b.tag}</span>
@@ -188,10 +187,7 @@ export default function Home() {
                   <div className="brand-ornament" aria-hidden="true" />
                 </div>
                 <div className="brand-body">
-                  <p className="brand-kr">
-                    {b.kr}
-                    {b.status && <span className="brand-stage">{b.status}</span>}
-                  </p>
+                  <p className="brand-kr">{b.kr}</p>
                   <h3>
                     {b.name}{b.version && <> <sup>{b.version}</sup></>}
                   </h3>
