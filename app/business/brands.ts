@@ -9,6 +9,8 @@ export type Brand = {
   status?: string;
   title: string;
   desc: string;
+  roles?: [role: string, responsibility: string][];
+  availability?: string;
   points: string[];
   links?: [string, string][];
   slides: Slide[];
@@ -104,10 +106,16 @@ export const brands: Brand[] = [
     id: "our-signal",
     name: "OUR SIGNAL",
     type: "Marketing Platform",
-    status: "개발 중",
-    title: "광고주와 마케터가 만나는 곳.",
-    desc: "아우어 시그널은 소상공인과 초기 브랜드를 위한 온라인 광고·마케팅 플랫폼입니다. 광고를 의뢰하고 마케터를 만나 결과를 확인하는 과정을 한곳에서 진행할 수 있도록 개발하고 있습니다.",
-    points: ["광고 의뢰", "AI 기반 분석", "마케터 매칭", "결과 리포트"],
+    status: "오픈 준비 중",
+    title: "광고주·마케터·운영사를 한곳에.",
+    desc: "아우어 시그널은 광고·마케팅과 IT 개발을 의뢰하는 플랫폼입니다. 운영사인 아우어에이치엘디에스가 의뢰를 접수하고 작업부터 납품, 정산까지 관리합니다.",
+    roles: [
+      ["광고주", "목표와 예산을 정해 업무를 의뢰합니다. 결과물을 검토한 뒤 수정을 요청하거나 승인합니다."],
+      ["운영사", "광고 기획과 콘텐츠 제작, 웹 개발을 직접 맡습니다. 의뢰가 몰리면 가입 후 승인을 받은 마케터에게 업무를 나눠 배정합니다."],
+      ["마케터", "배정받은 업무를 수락하고 작업물을 제출합니다. 광고주가 결과물을 승인하면 해당 작업이 정산 대상이 됩니다."],
+    ],
+    availability: "마케터 가입과 정산금 출금 신청 기능은 현재 준비 중입니다.",
+    points: ["광고·개발 의뢰", "AI 기반 분석", "마케터 업무 배정", "검수 및 정산"],
     links: [["아우어 시그널 방문", ourSignalUrl]],
     slides: screens("oursignal", [
       ["2.png", "서비스 메인 · 개발 화면", "아우어 시그널 광고 의뢰 서비스 메인 시안"],
