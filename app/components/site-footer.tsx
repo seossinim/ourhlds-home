@@ -1,4 +1,4 @@
-import { enterwaUrl } from "../service-links";
+import { enterwaUrl, ourSignalUrl } from "../service-links";
 import Link from "next/link";
 import Image from "next/image";
 import { contactEmail, contactLink } from "../executive-contacts";
@@ -24,7 +24,7 @@ const groups = [
       ["홀로알다", "https://holoalda.com"],
       ["연예Wa닷컴", enterwaUrl],
       ["원아우어", "/business#1our"],
-      ["아우어 시그널", "/business#our-signal"],
+      ["아우어 시그널", ourSignalUrl],
     ],
   },
   {
