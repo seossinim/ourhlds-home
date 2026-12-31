@@ -284,6 +284,10 @@ export default function Home() {
                 <p>{enterwaDevelopment.agency} · 등록 신청</p>
                 <dl className="tech-filing">
                   <div>
+                    <dt>2027년 1월 1일</dt>
+                    <dd>AI 통합 경영시스템</dd>
+                  </div>
+                  <div>
                     <dt>2026년 {enterwaDevelopment.applicationDate}</dt>
                     <dd>{enterwaDevelopment.name}</dd>
                   </div>
