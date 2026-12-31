@@ -51,6 +51,7 @@ const groups = [
 const channels = [
   ["베리덕", "https://www.youtube.com/@beriduk0607", "https://www.instagram.com/beriduk0607/"],
   ["홀로알다", "https://www.youtube.com/@holo4200", "https://www.instagram.com/hologadese0629_official/"],
+  ["연예Wa닷컴", "https://www.youtube.com/@enterwanews", "https://www.instagram.com/enterwaofficial/"],
   [
     "원아우어",
     "https://www.youtube.com/@1%EC%9D%B8%EA%B0%80%EA%B5%AC%EC%9D%B4%EC%BB%A4%EB%A8%B8%EC%8A%A41OUR",

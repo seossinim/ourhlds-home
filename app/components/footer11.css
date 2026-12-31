@@ -34,3 +34,14 @@
     font-size: 13px;
   }
 }
+
+/* Keep all five brand channels in a single row, with horizontal scrolling on narrow screens. */
+.closing .channel-row {
+  grid-template-columns: repeat(5, minmax(180px, 1fr));
+  column-gap: 16px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.closing .channel-row > div {
+  flex-direction: row;
+}
