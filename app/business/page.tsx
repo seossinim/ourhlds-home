@@ -73,7 +73,6 @@ export default function BusinessPage() {
                     ))}
                   </dl>
                 )}
-                {b.availability && <p className="biz-availability">{b.availability}</p>}
                 <ul className="biz-points">
                   {b.points.map((p) => (
                     <li key={p}>{p}</li>

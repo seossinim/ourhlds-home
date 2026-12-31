@@ -155,16 +155,6 @@
   text-wrap: pretty;
   overflow-wrap: anywhere;
 }
-.biz-availability {
-  margin-top: 14px;
-  padding-left: 10px;
-  border-left: 2px solid var(--tone);
-  color: var(--tone);
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.6;
-  letter-spacing: -0.02em;
-}
 .biz-points {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
