@@ -7,7 +7,7 @@ export default function IRPage() {
   const youtubeId = "E5ID5dzMq_k";
   const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeId}`;
 
-  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=31ddf059";
+  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=96957ae3";
   const irDeckName = "OUR-HLDS-IR-DECK-PRE-SERIES-A-2027.pdf";
 
   const cards = [
