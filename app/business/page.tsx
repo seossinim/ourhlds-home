@@ -63,6 +63,17 @@ export default function BusinessPage() {
                 </h2>
                 <h3>{b.title}</h3>
                 <p className="biz-desc">{b.desc}</p>
+                {b.roles && (
+                  <dl className="biz-roles">
+                    {b.roles.map(([role, responsibility]) => (
+                      <div key={role}>
+                        <dt>{role}</dt>
+                        <dd>{responsibility}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+                {b.availability && <p className="biz-availability">{b.availability}</p>}
                 <ul className="biz-points">
                   {b.points.map((p) => (
                     <li key={p}>{p}</li>
