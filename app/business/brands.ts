@@ -1,4 +1,4 @@
-import { enterwaUrl } from "../service-links";
+import { enterwaUrl, ourSignalUrl } from "../service-links";
 import type { Slide } from "./gallery";
 
 export type Brand = {
@@ -108,6 +108,7 @@ export const brands: Brand[] = [
     title: "광고주와 마케터가 만나는 곳.",
     desc: "아우어 시그널은 소상공인과 초기 브랜드를 위한 온라인 광고·마케팅 플랫폼입니다. 광고를 의뢰하고 마케터를 만나 결과를 확인하는 과정을 한곳에서 진행할 수 있도록 개발하고 있습니다.",
     points: ["광고 의뢰", "AI 기반 분석", "마케터 매칭", "결과 리포트"],
+    links: [["아우어 시그널 방문", ourSignalUrl]],
     slides: screens("oursignal", [
       ["2.png", "서비스 메인 · 개발 화면", "아우어 시그널 광고 의뢰 서비스 메인 시안"],
       ["3.png", "광고 요청 · 개발 화면", "광고 정보를 입력하는 단계의 화면 시안"],

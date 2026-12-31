@@ -1,6 +1,6 @@
 import { coreDevelopment, enterwaDevelopment, totalDays } from "./development";
 import { beridukUpdatePress } from "./media";
-import { enterwaUrl } from "./service-links";
+import { enterwaUrl, ourSignalUrl } from "./service-links";
 import Link from "next/link";
 import Image from "next/image";
 import BrandFilm from "./components/brand-film";
@@ -59,7 +59,7 @@ const brands = [
     tag: "DIGITAL MARKETING",
     desc: "광고주가 캠페인에 맞는 마케터를 만날 수 있는 플랫폼을 개발하고 있습니다.",
     image: "/images/oursignal/mark.webp",
-    href: "/business#our-signal",
+    href: ourSignalUrl,
     style: "oursignal",
   },
 ];
