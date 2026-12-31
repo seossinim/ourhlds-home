@@ -56,7 +56,7 @@ const brands = [
     version: "",
     kr: "아우어 시그널",
     tag: "MARKETING & IT",
-    desc: "광고·마케팅·IT 개발 통합 플랫폼입니다. 브랜드 홍보부터 웹서비스 구축, AI 도입까지 한곳에서 의뢰할 수 있습니다.",
+    desc: "광고·마케팅·IT 개발 통합 플랫폼입니다. 브랜드 홍보부터 웹서비스 구축, AI·데이터 솔루션까지 한곳에서 의뢰할 수 있습니다.",
     image: "/images/oursignal/mark.webp",
     href: ourSignalUrl,
     style: "oursignal",

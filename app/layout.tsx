@@ -20,7 +20,7 @@ const manrope = localFont({
   variable: "--font-en",
 });
 const description =
-  "아우어에이치엘디에스의 차세대 AI 검색 종합 포털 베리덕, 홀로알다, 연예Wa닷컴, 원아우어와 광고·마케팅·IT 개발 통합 플랫폼 아우어 시그널을 소개합니다.";
+  "아우어에이치엘디에스의 차세대 AI 검색 종합 포털 베리덕, 홀로알다, 연예Wa닷컴, 원아우어와 광고·마케팅·IT 개발 통합 플랫폼 아우어 시그널의 AI·데이터 솔루션을 소개합니다.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ourhlds.com"),
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     "OUR SIGNAL",
     "아우어 시그널",
     "광고·마케팅·IT 개발 통합 플랫폼",
-    "AI 솔루션",
+    "AI·데이터 솔루션",
     "홀로알다",
     "1OUR",
     "온라인 광고",
