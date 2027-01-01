@@ -219,8 +219,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="section-intro">
-              베리덕과 홀로알다, 연예Wa닷컴, AI 통합 경영시스템의 핵심 기능을 직접 개발했습니다.
-              베리덕에서는 웹 문서를 수집하고 색인을 만들어 검색 결과의 순서를 정하는 기술까지 자체 개발했습니다.
+              베리덕의 검색 엔진과 홀로알다 2.0의 핵심 기능, 연예Wa닷컴의 통합 뉴스룸과 AI 통합 경영시스템을 직접 개발했습니다.
             </p>
           </div>
           <div className="tech-dashboard">
@@ -261,7 +260,7 @@ export default function Home() {
               <Icon name="tech" />
               <div>
                 <h3>베리덕 자체 검색 엔진</h3>
-                <p>한국어의 띄어쓰기와 조사 차이를 고려해 검색어를 분석하고, 관련 문서의 순서를 정하는 알고리즘을 개발했습니다.</p>
+                <p>베리덕에서 궁금한 주제를 검색하면 웹 문서와 함께 블로그, 클럽 등에서 이용자들이 나눈 이야기를 찾아볼 수 있습니다.</p>
                 <Link className="tech-link" href="/pr#beriduk-update">
                   검색 기술 소식 <Icon name="arrow" />
                 </Link>
@@ -271,7 +270,7 @@ export default function Home() {
               <Icon name="globe" />
               <div>
                 <h3>웹마스터센터</h3>
-                <p>웹사이트 운영자는 사이트 소유권을 확인한 뒤 사이트맵을 제출하고 페이지별 수집과 색인 상태를 확인할 수 있습니다.</p>
+                <p>웹마스터센터에 사이트를 등록하고 각 페이지가 베리덕 검색 결과에 표시되는지 확인할 수 있습니다.</p>
                 <a className="tech-link" href="https://www.beriduk.com/webmaster" target="_blank" rel="noopener noreferrer">
                   웹마스터센터 방문 <Icon name="diagonal" />
                 </a>
@@ -293,7 +292,7 @@ export default function Home() {
                 <h3>CPC 부정클릭 방지 시스템</h3>
                 <p>의심 클릭은 과금을 보류합니다. 부정클릭으로 확인되면 해당 클릭으로 차감된 광고비 전액을 광고 잔액으로 돌려드립니다.</p>
                 <Link className="tech-link" href="/business#click-protection">
-                  광고비 보호 절차 <Icon name="arrow" />
+                  광고비 보호 안내 <Icon name="arrow" />
                 </Link>
               </div>
             </div>
@@ -325,7 +324,7 @@ export default function Home() {
               <Icon name="network" />
               <div>
                 <h3>AI EXECUTIVE OFFICE</h3>
-                <p>대표와 AI 경영진이 기술, 전략, 행정 업무를 함께 검토할 수 있도록 사내 통합 경영시스템을 직접 개발해 운영하고 있습니다.</p>
+                <p>아우어에이치엘디에스가 자체 개발한 AI 통합 경영시스템입니다. 기술 개발과 사업 전략, 기업 행정에 AI를 활용합니다.</p>
                 <Link className="tech-link" href="/ceo#executives">
                   AI 경영진 소개 <Icon name="arrow" />
                 </Link>

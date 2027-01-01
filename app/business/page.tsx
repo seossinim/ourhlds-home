@@ -15,8 +15,8 @@ const adCenters = [
 ] as const;
 
 const protectionSteps = [
-  ["클릭 검증", "광고 노출 기록과 클릭 횟수, 클릭 간격을 함께 살핍니다. 같은 IP를 쓴다는 이유만으로 부정클릭으로 판단하지 않습니다."],
-  ["과금 보류", "의심스러운 클릭은 판정이 끝날 때까지 광고비를 차감하지 않습니다. 유효한 클릭만 과금 대상에 포함합니다."],
+  ["유효 클릭 과금", "유효한 클릭에만 광고비를 청구합니다. 부정클릭으로 확인된 건은 과금 대상에서 제외합니다."],
+  ["과금 보류", "부정클릭이 의심되면 확인이 끝날 때까지 해당 클릭에 대한 과금을 보류합니다."],
   ["광고비 반환", "과금 후 부정클릭으로 확인되면 해당 클릭 비용 전액을 광고 잔액으로 돌려드립니다. 광고주센터에서 보호 금액과 반환 내역을 확인할 수 있습니다."],
 ] as const;
 
@@ -78,7 +78,7 @@ export default function BusinessPage() {
                 </h2>
                 <h3>{b.title}</h3>
                 <p className="biz-desc">{b.desc}</p>
-                {b.process && <p className="biz-desc">{b.process}</p>}
+                {b.example && <p className="biz-desc">{b.example}</p>}
                 {b.points && (
                   <ul className="biz-points">
                     {b.points.map((p) => (
@@ -162,7 +162,7 @@ export default function BusinessPage() {
               <h3 className="text-[23px] font-bold leading-tight tracking-[-0.04em] sm:text-[28px]">CPC 부정클릭 방지 시스템</h3>
             </div>
             <p className="mt-4 text-[15px] leading-7 text-[#395846]">
-              세 매체의 클릭당 과금(CPC) 광고에 같은 보호 기준을 적용합니다.
+              세 매체의 클릭당 과금(CPC) 광고에 자체 개발한 부정클릭 방지 기술을 적용했습니다.
             </p>
             <ol className="mt-6 grid gap-5">
               {protectionSteps.map(([title, description], index) => (
