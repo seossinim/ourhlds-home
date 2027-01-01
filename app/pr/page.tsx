@@ -276,7 +276,6 @@ export default function PRPage() {
               이미 광고비를 차감했다면 해당 클릭 비용 전액을 광고 잔액으로 돌려드립니다.
               광고주는 센터에서 처리 사유와 반환 내역을 확인할 수 있습니다.
             </p>
-            <p>{advertiserLaunch.payment}</p>
             <div className="mt-4 flex flex-wrap gap-x-6 text-sm font-semibold text-[#17603d]">
               {advertiserLaunch.notices.map(([name, href]) => (
                 <a key={href} href={href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 hover:underline">

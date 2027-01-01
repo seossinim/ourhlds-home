@@ -153,7 +153,6 @@ export default function BusinessPage() {
               ))}
             </div>
             <p className="mt-4 text-sm leading-6 text-[#526659]">
-              {advertiserLaunch.payment}{" "}
               <Link className="font-semibold text-[#17603d] underline" href="/pr#advertiser-launch">오픈 공지 보기</Link>
             </p>
           </div>
