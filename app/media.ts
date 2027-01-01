@@ -7,6 +7,18 @@ export const beriFilm = {
   url: "https://www.youtube.com/watch?v=4dkgzgLj2Nc",
 };
 
+export const advertiserLaunch = {
+  date: "2027-01-01",
+  title: "광고주센터 오픈과 부정클릭 방지 시스템 도입",
+  services: "베리덕·홀로알다·연예Wa닷컴",
+  payment: "결제와 유료 광고 집행은 토스페이먼츠 심사 승인과 결제 연동을 마친 뒤 시작합니다.",
+  notices: [
+    ["베리덕 공지", "https://www.beriduk.com/notices/0617d22f-5b9d-4394-9071-7b1673e26079"],
+    ["홀로알다 공지", "https://www.holoalda.com/notice?id=8"],
+    ["연예Wa닷컴 공식 블로그", "https://blog.naver.com/enterwaofficial/224539598260"],
+  ],
+} as const;
+
 export const beridukNotices = {
   search: {
     date: "2026-12-29",

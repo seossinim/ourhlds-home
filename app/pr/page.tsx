@@ -3,7 +3,7 @@ import { enterwaUrl } from "../service-links";
 import Link from "next/link";
 import Contour from "../components/contour";
 import VideoPlayer from "../components/video-player";
-import { beriFilm, beridukNotices, beridukUpdatePress, decemberCoverage, holoFilm, launchPress } from "../media";
+import { advertiserLaunch, beriFilm, beridukNotices, beridukUpdatePress, decemberCoverage, holoFilm, launchPress } from "../media";
 import BrandFilm from "../components/brand-film";
 
 export default function PRPage() {
@@ -233,6 +233,9 @@ export default function PRPage() {
           </p>
         </div>
         <nav aria-label="페이지 내 이동" className="section-index">
+          <a href="#advertiser-launch">
+            광고주센터<span aria-hidden="true">↓</span>
+          </a>
           <a href="#beriduk-update">
             베리덕 4.0<span aria-hidden="true">↓</span>
           </a>
@@ -249,6 +252,40 @@ export default function PRPage() {
             언론 보도<span aria-hidden="true">↓</span>
           </a>
         </nav>
+      </section>
+
+      <section className="company-update" id="advertiser-launch" aria-labelledby="advertiser-title">
+        <div>
+          <div>
+            <span className="update-date">
+              <time dateTime={advertiserLaunch.date}>{advertiserLaunch.date.replaceAll("-", ".")}</time> · COMPANY UPDATE
+            </span>
+            <h2 id="advertiser-title">{advertiserLaunch.title}</h2>
+            <Link className="line-link" href="/business#advertisers">
+              매체별 광고주센터 <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+          <div>
+            <p>
+              아우어에이치엘디에스가 광고주센터를 열었습니다. 광고주는 지면과 예산, 노출 시간대를 직접 설정하고 소재 심사를 신청할 수 있습니다.
+              자체 개발한 광고주센터와 클릭당 과금(CPC) 광고의 부정클릭 방지 시스템을 {advertiserLaunch.services}에 적용했습니다.
+            </p>
+            <p>
+              광고가 실제로 노출됐는지, 짧은 시간에 클릭이 반복됐는지 등을 확인합니다.
+              의심스러운 클릭은 과금을 보류하고, 부정클릭으로 확인되면 광고비를 청구하지 않습니다.
+              이미 광고비를 차감했다면 해당 클릭 비용 전액을 광고 잔액으로 돌려드립니다.
+              광고주는 센터에서 처리 사유와 반환 내역을 확인할 수 있습니다.
+            </p>
+            <p>{advertiserLaunch.payment}</p>
+            <div className="mt-4 flex flex-wrap gap-x-6 text-sm font-semibold text-[#17603d]">
+              {advertiserLaunch.notices.map(([name, href]) => (
+                <a key={href} href={href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 hover:underline">
+                  {name} <span aria-hidden="true">↗</span><span className="sr-only">새 창</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
       </section>
 
       <section id="beriduk-update" aria-labelledby="search-announcement" className="px-5 pr-spotlight">

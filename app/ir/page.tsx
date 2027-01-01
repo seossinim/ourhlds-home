@@ -196,6 +196,10 @@ export default function IRPage() {
 
           <div id="portfolio" className="flex scroll-mt-28 flex-col gap-5">
             <h2 className="text-[30px] font-bold tracking-[-0.05em]">현재 사업 현황</h2>
+            <p className="text-[15px] leading-7 text-[#41594b]">
+              베리덕·홀로알다·연예Wa닷컴에 자체 개발한 광고주센터와 CPC 부정클릭 방지 시스템을 적용했습니다.{" "}
+              <Link href="/business#advertisers" className="font-semibold text-[#176b4d] underline">광고 사업 소개</Link>
+            </p>
             <div className="grid flex-1 gap-4 sm:grid-cols-2">
               {cards.map(([id, area, brand, desc]) => (
                 <Link

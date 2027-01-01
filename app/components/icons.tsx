@@ -11,6 +11,7 @@ type Name =
   | "commerce"
   | "platform"
   | "marketing"
+  | "shield"
   | "tech"
   | "network"
   | "file"
@@ -69,6 +70,12 @@ const paths: Record<Name, React.ReactNode> = {
   platform: (
     <>
       <path d="m3 6 9-4 9 4-9 4zM3 12l9 4 9-4M3 18l9 4 9-4" />
+    </>
+  ),
+  shield: (
+    <>
+      <path d="M12 2 3.5 5v6c0 5 3.3 8.6 8.5 11 5.2-2.4 8.5-6 8.5-11V5L12 2Z" />
+      <path d="m8 11.5 2.7 2.7 5.4-5.4" />
     </>
   ),
   marketing: (

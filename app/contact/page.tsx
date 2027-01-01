@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Contour from "../components/contour";
 import ContactEmail from "../components/contact-email";
 import { contactEmail, contactLink, officialEmails } from "../executive-contacts";
@@ -34,6 +35,9 @@ export default function ContactPage() {
           </p>
         </div>
         <nav aria-label="페이지 내 이동" className="section-index">
+          <Link href="/business#advertisers">
+            광고주센터 안내<span aria-hidden="true">→</span>
+          </Link>
           <a href="#contact-info">
             공식 문의처<span aria-hidden="true">↓</span>
           </a>

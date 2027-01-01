@@ -36,6 +36,7 @@ export const brands: Brand[] = [
     links: [
       ["베리덕 방문", "https://www.beriduk.com/"],
       ["웹마스터센터", "https://www.beriduk.com/webmaster"],
+      ["광고주센터 안내", "/business#advertisers"],
     ],
     slides: screens("beriduk", [
       ["ai-core.jpg", "AI 검색", "베리덕 AI 검색창과 오늘의 추천 질문"],
@@ -61,7 +62,10 @@ export const brands: Brand[] = [
       "생활 정보 공유",
       "포인트샵",
     ],
-    links: [["홀로알다 방문", "https://holoalda.com/"]],
+    links: [
+      ["홀로알다 방문", "https://holoalda.com/"],
+      ["광고주센터 안내", "/business#advertisers"],
+    ],
     slides: screens("holoalda", [
       ["2.png", "홀로알다 홈", "1인 가구 익명 소통 플랫폼 홀로알다 2.0의 첫 화면"],
       ["3.png", "혼삶 생활 도우미", "혼자 사는 사람을 위한 AI 생활 도우미"],
@@ -78,6 +82,7 @@ export const brands: Brand[] = [
     points: ["연예·스포츠 뉴스", "우리는 ING", "Wa TV", "기사 제보·보도자료"],
     links: [
       ["연예Wa닷컴 방문", enterwaUrl],
+      ["광고주센터 안내", "/business#advertisers"],
       ["미디어 협력 문의", "/contact"],
     ],
     slides: screens("enterwa", [
