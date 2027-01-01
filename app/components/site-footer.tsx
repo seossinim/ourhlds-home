@@ -32,6 +32,7 @@ const groups = [
     links: [
       ["미디어 · 소식", "/pr"],
       ["기업 정보 · IR", "/ir"],
+      ["광고주센터", "/business#advertisers"],
       ["비즈니스 문의", "/contact"],
       ["공식 블로그", "https://blog.naver.com/ourhldscompany"],
       ["대표 유튜브", "https://www.youtube.com/@seossinim"],

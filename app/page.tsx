@@ -1,5 +1,5 @@
 import { coreDevelopment, enterwaDevelopment, totalDays } from "./development";
-import { beridukUpdatePress } from "./media";
+import { advertiserLaunch, beridukUpdatePress } from "./media";
 import { enterwaUrl, ourSignalUrl } from "./service-links";
 import Link from "next/link";
 import Image from "next/image";
@@ -278,6 +278,26 @@ export default function Home() {
               </div>
             </div>
             <div>
+              <Icon name="marketing" />
+              <div>
+                <h3>광고주센터</h3>
+                <p>광고주센터를 직접 개발해 {advertiserLaunch.services}에 적용했습니다. 광고주는 지면과 예산, 노출 시간대를 정하고 소재 심사를 신청할 수 있습니다.</p>
+                <Link className="tech-link" href="/business#advertisers">
+                  매체별 광고주센터 <Icon name="arrow" />
+                </Link>
+              </div>
+            </div>
+            <div>
+              <Icon name="shield" />
+              <div>
+                <h3>CPC 부정클릭 방지 시스템</h3>
+                <p>의심 클릭은 과금을 보류합니다. 부정클릭으로 확인되면 해당 클릭으로 차감된 광고비 전액을 광고 잔액으로 돌려드립니다.</p>
+                <Link className="tech-link" href="/business#click-protection">
+                  광고비 보호 절차 <Icon name="arrow" />
+                </Link>
+              </div>
+            </div>
+            <div>
               <Icon name="file" />
               <div>
                 <h3>프로그램 저작권 등록</h3>
@@ -333,6 +353,12 @@ export default function Home() {
               <BrandFilm />
             </div>
             <div className="news-list">
+              <Link href="/pr#advertiser-launch">
+                <span><time dateTime={advertiserLaunch.date}>{advertiserLaunch.date.replaceAll("-", ".")}</time> / COMPANY UPDATE</span>
+                <h3>{advertiserLaunch.title}</h3>
+                <p>{advertiserLaunch.services}에 자체 개발한 광고 기술 적용</p>
+                <Icon name="arrow" />
+              </Link>
               {beridukUpdatePress.map((article) => (
                 <a key={article.url} href={article.url} target="_blank" rel="noopener noreferrer">
                   <span>{article.date} / PRESS</span>

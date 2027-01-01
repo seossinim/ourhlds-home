@@ -2,10 +2,23 @@ import Link from "next/link";
 import Contour from "../components/contour";
 import { Icon } from "../components/icons";
 import VideoPlayer from "../components/video-player";
-import { beriFilm, holoFilm } from "../media";
+import { advertiserLaunch, beriFilm, holoFilm } from "../media";
+import { advertiserLinks } from "../service-links";
 import Gallery from "./gallery";
 import { brands } from "./brands";
 import "./business.css";
+
+const adCenters = [
+  ["베리덕 광고주센터", "통합검색·쇼핑·포털 홈", advertiserLinks.beriduk],
+  ["홀로알다 광고센터", "커뮤니티·검색 결과", advertiserLinks.holoalda],
+  ["연예Wa닷컴 광고센터", "홈·기사·검색 결과·Wa TV", advertiserLinks.enterwa],
+] as const;
+
+const protectionSteps = [
+  ["클릭 검증", "광고 노출 기록과 클릭 횟수, 클릭 간격을 함께 살핍니다. 같은 IP를 쓴다는 이유만으로 부정클릭으로 판단하지 않습니다."],
+  ["과금 보류", "의심스러운 클릭은 판정이 끝날 때까지 광고비를 차감하지 않습니다. 유효한 클릭만 과금 대상에 포함합니다."],
+  ["광고비 반환", "과금 후 부정클릭으로 확인되면 해당 클릭 비용 전액을 광고 잔액으로 돌려드립니다. 광고주센터에서 보호 금액과 반환 내역을 확인할 수 있습니다."],
+] as const;
 
 const videos = [
   { brand: "BERIDUK", title: beriFilm.title + " · 30초", videoId: beriFilm.id, old: "hEdMAc5fWPk" },
@@ -39,6 +52,9 @@ export default function BusinessPage() {
               <span aria-hidden="true">↓</span>
             </a>
           ))}
+          <a href="#advertisers">
+            광고주센터<span aria-hidden="true">↓</span>
+          </a>
           <a href="#films">
             브랜드 영상<span aria-hidden="true">↓</span>
           </a>
@@ -109,6 +125,58 @@ export default function BusinessPage() {
               )}
             </article>
           ))}
+        </div>
+      </section>
+
+      <section id="advertisers" aria-labelledby="advertisers-title" className="mx-auto mt-16 max-w-[1320px] px-5 pt-6 md:mt-24">
+        <div className="grid gap-10 border-y border-[#cddace] py-10 md:py-16 lg:grid-cols-2 lg:gap-20">
+          <div>
+            <p className="text-[11px] font-bold tracking-[0.22em] text-[#176b4d]">ADVERTISER CENTER</p>
+            <h2 id="advertisers-title" className="mt-3 text-[34px] font-bold leading-tight tracking-[-0.05em] md:text-[48px]">
+              매체별 광고주센터
+            </h2>
+            <p className="mt-5 text-[16px] leading-7 text-[#435c4b]">
+              {advertiserLaunch.services}에 자체 개발한 광고주센터를 적용했습니다.
+              광고주는 지면과 예산, 노출 요일과 시간대를 정할 수 있습니다. 광고 소재와 연결 페이지는 집행 전에 심사합니다.
+            </p>
+            <div className="mt-7 divide-y divide-[#d6e1d6] border-y border-[#d6e1d6]">
+              {adCenters.map(([label, placements, href]) => (
+                <a key={href} href={href} target="_blank" rel="noopener noreferrer"
+                  className="group flex items-center justify-between gap-3 py-4 text-[#13462e]">
+                  <span className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:gap-4">
+                    <strong className="text-[17px] font-bold group-hover:underline">{label}</strong>
+                    <span className="text-sm text-[#526659]">{placements}</span>
+                  </span>
+                  <Icon name="diagonal" className="size-5 shrink-0" />
+                  <span className="sr-only">새 창</span>
+                </a>
+              ))}
+            </div>
+            <p className="mt-4 text-sm leading-6 text-[#526659]">
+              {advertiserLaunch.payment}{" "}
+              <Link className="font-semibold text-[#17603d] underline" href="/pr#advertiser-launch">오픈 공지 보기</Link>
+            </p>
+          </div>
+          <div id="click-protection" className="rounded-2xl bg-[#eaf3ea] p-6 sm:p-9">
+            <div className="flex items-center gap-3 text-[#165235]">
+              <Icon name="shield" className="size-8 shrink-0" />
+              <h3 className="text-[23px] font-bold leading-tight tracking-[-0.04em] sm:text-[28px]">CPC 부정클릭 방지 시스템</h3>
+            </div>
+            <p className="mt-4 text-[15px] leading-7 text-[#395846]">
+              세 매체의 클릭당 과금(CPC) 광고에 같은 보호 기준을 적용합니다.
+            </p>
+            <ol className="mt-6 grid gap-5">
+              {protectionSteps.map(([title, description], index) => (
+                <li key={title} className="flex gap-4">
+                  <span className="mt-0.5 text-sm font-bold text-[#267048]" aria-hidden="true">0{index + 1}</span>
+                  <div>
+                    <h4 className="text-[17px] font-bold text-[#173725]">{title}</h4>
+                    <p className="mt-1 text-[15px] leading-6 text-[#395846]">{description}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
       </section>
 

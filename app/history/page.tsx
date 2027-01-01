@@ -1,7 +1,7 @@
 import { enterwaDevelopment } from "../development";
 import { enterwaUrl } from "../service-links";
 import Contour from "../components/contour";
-import { beridukNotices } from "../media";
+import { advertiserLaunch, beridukNotices } from "../media";
 
 export default function HistoryPage() {
   const highlights = [
@@ -11,9 +11,18 @@ export default function HistoryPage() {
     ["2024", "OUR H.L.D.S 설립"],
     ["2025", "1OUR·OUR SIGNAL 확장"],
     ["2026", "베리덕 4.0 · 홀로알다 2.0 출시와 자체 검색 엔진 구축"],
+    ["2027", "광고주센터 오픈과 부정클릭 방지 시스템 적용"],
   ];
 
   const timeline = [
+    {
+      year: "2027",
+      title: advertiserLaunch.title,
+      items: [
+        `1월 1일 ${advertiserLaunch.services}에 자체 개발한 광고주센터 적용`,
+        "1월 1일 세 매체에 CPC 부정클릭 방지 시스템 적용 · 의심 클릭 과금 보류 및 광고비 반환 기능 도입",
+      ],
+    },
     {
       year: "2026",
       title: "자체 검색 엔진 구축과 AI 경영지원 체계 출범",
@@ -122,17 +131,20 @@ export default function HistoryPage() {
           <h1 className="mt-6 max-w-4xl text-[40px] font-bold leading-[1.12] tracking-[-0.055em] md:text-[68px]">
             홀로에서 시작해,
             <br />
-            자체 검색 엔진까지.
+            광고주센터까지.
           </h1>
 
           <p className="mt-7 max-w-2xl text-[16px] leading-8 text-black/55">
             1인 가구를 위한 홀로 프로젝트에서 출발해 홀로알다와 베리덕을 선보였습니다.
-            베리덕 검색 엔진과 연예Wa닷컴 통합 뉴스룸 시스템도 자체 개발했습니다.
+            베리덕 검색 엔진과 연예Wa닷컴 통합 뉴스룸에 이어 광고주센터와 부정클릭 방지 시스템도 자체 개발했습니다.
           </p>
         </div>
         <nav aria-label="페이지 내 이동" className="section-index">
           <a href="#timeline">
             전체 연혁<span aria-hidden="true">↓</span>
+          </a>
+          <a href="#year-2027">
+            2027년 주요 성과<span aria-hidden="true">↓</span>
           </a>
           <a href="#year-2026">
             2026년 주요 성과<span aria-hidden="true">↓</span>
@@ -141,12 +153,12 @@ export default function HistoryPage() {
       </section>
 
       <section className="px-5 pb-20">
-        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-6">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 md:grid-cols-4 xl:grid-cols-7">
           {highlights.map(([year, text]) => (
             <a
               href={"#year-" + year}
               key={year}
-              className="rounded-[28px] border border-black/10 bg-white p-6 shadow-sm"
+              className="rounded-[28px] border border-black/10 bg-white p-5 shadow-sm last:col-span-2 xl:last:col-span-1"
             >
               <p className="text-[26px] font-bold tracking-[-0.05em] text-[#099250]">{year}</p>
               <p className="mt-4 text-[14px] font-semibold leading-6 text-black/60">{text}</p>
