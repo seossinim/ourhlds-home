@@ -43,7 +43,7 @@ export default function PRPage() {
       id: "holoalda-voice",
       date: "2026.08",
       title: "홀로알다 ‘으니·예니’ 음성 서비스 베타 공개",
-      summary: "홀로알다의 AI 캐릭터 으니·예니와 목소리로 대화를 나눌 수 있도록 음성 인식과 합성 기술을 적용했습니다.",
+      summary: "홀로알다에서 AI 캐릭터 으니·예니와 목소리로 대화를 나눌 수 있습니다.",
       coverage: "voice-coverage",
     },
   ];
@@ -100,7 +100,7 @@ export default function PRPage() {
       category: "AI SERVICE",
       date: "2026.08",
       title: "스타트업 아우어에이치엘디에스, 홀로알다 AI 캐릭터 ‘으니·예니’ 음성 서비스 베타 공개",
-      desc: "AI 캐릭터 으니·예니에 음성 인식(STT)과 음성 합성(TTS)을 적용하고 캐릭터별 성격과 음성을 살린 음성 서비스를 공개했습니다.",
+      desc: "홀로알다에서 저마다 다른 성격과 목소리를 가진 AI 캐릭터 으니·예니와 대화할 수 있는 음성 서비스를 공개했습니다.",
       media: "피앤피뉴스",
       url: "https://www.gosiweek.com/article/1065574909826630",
     },
@@ -271,7 +271,6 @@ export default function PRPage() {
               자체 개발한 광고주센터와 클릭당 과금(CPC) 광고의 부정클릭 방지 시스템을 {advertiserLaunch.services}에 적용했습니다.
             </p>
             <p>
-              광고가 실제로 노출됐는지, 짧은 시간에 클릭이 반복됐는지 등을 확인합니다.
               의심스러운 클릭은 과금을 보류하고, 부정클릭으로 확인되면 광고비를 청구하지 않습니다.
               이미 광고비를 차감했다면 해당 클릭 비용 전액을 광고 잔액으로 돌려드립니다.
               광고주는 센터에서 처리 사유와 반환 내역을 확인할 수 있습니다.
@@ -299,10 +298,9 @@ export default function PRPage() {
               웹마스터센터 정식 오픈
             </h2>
             <p>
-              베리덕이 자체 검색 엔진과 검색 알고리즘을 구축했습니다. 사이트 운영자는 웹마스터센터에서 사이트 소유권을
-              확인하고 사이트맵을 제출하거나 페이지 색인을 요청할 수 있습니다.
+              베리덕이 자체 검색 엔진을 선보였습니다. 웹 문서부터 베리로그와 베리클럽의 글까지 한곳에서 찾을 수 있습니다.
             </p>
-            <p>세부 검색 기능과 개인화 기능은 순차적으로 적용합니다.</p>
+            <p>웹사이트 운영자는 웹마스터센터에 사이트를 등록하고 페이지별로 검색 노출 여부를 확인할 수 있습니다.</p>
             <div className="pr-resources">
               <a href={search.url} title={search.title} target="_blank" rel="noopener noreferrer">
                 공식 공지 보기 <span aria-hidden="true">↗</span>
@@ -440,7 +438,7 @@ export default function PRPage() {
             </h2>
 
             <p className="mt-6 text-[15px] leading-8 text-black/55">
-              아우어 시그널은 광고·마케팅·IT 개발 통합 플랫폼입니다. 운영사가 프로젝트를 직접 수행하거나 전문 마케터·개발자와 함께 광고 콘텐츠 제작, 웹사이트 구축, AI·데이터 솔루션 구축을 진행합니다.
+              아우어 시그널은 광고·마케팅·IT 개발 통합 플랫폼입니다. 브랜드 홍보를 위한 콘텐츠 제작부터 웹사이트 개발, 기업 맞춤형 AI·데이터 솔루션 구축까지 한곳에서 의뢰할 수 있습니다.
             </p>
 
             <a

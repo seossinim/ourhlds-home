@@ -118,8 +118,7 @@ export default function CEOPage() {
 
             <p className="mt-6 text-[17px] leading-9 text-black/65">
               현재 원아우어(1OUR), 홀로알다 2.0, 베리덕 4.0의 기획과 운영을 총괄합니다.
-              베리덕 자체 검색 엔진과 검색 알고리즘 구축을 이끌었으며, 연예Wa닷컴의 디지털 미디어 사업을 총괄합니다.
-              기술·전략·행정 분야의 AI 경영진과 함께 사업을 검토하고 최종 결정을 내립니다.
+              베리덕 자체 검색 엔진 구축을 이끌었으며, 연예Wa닷컴의 디지털 미디어 사업을 총괄합니다.
             </p>
 
             <div className="mt-10 grid gap-4 sm:grid-cols-2">

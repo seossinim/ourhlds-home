@@ -7,7 +7,7 @@ export default function IRPage() {
   const youtubeId = "E5ID5dzMq_k";
   const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeId}`;
 
-  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=42c81d00";
+  const irDeckFile = "/files/our-hlds-ir-deck-pre-series-a.pdf?v=ef71ea2f";
   const irDeckName = "OUR-HLDS-IR-DECK-PRE-SERIES-A-2027.pdf";
 
   const cards = [
@@ -36,7 +36,7 @@ export default function IRPage() {
   const highlights = [
     [
       "01", "자체 검색 기술",
-      "베리덕은 검색어와 콘텐츠의 관련성, 정보의 최신성을 반영하는 검색 알고리즘을 개발했습니다. 세부 기능은 순차적으로 적용합니다.",
+      "베리덕은 자체 검색 엔진과 웹마스터센터를 선보였습니다. 웹사이트 운영자는 각 페이지가 검색 결과에 표시되는지 확인할 수 있습니다.",
     ],
     [
       "02", "1인 가구의 일상",
@@ -44,11 +44,11 @@ export default function IRPage() {
     ],
     [
       "03", "미디어·마케팅·IT 개발",
-      "연예Wa닷컴은 기사와 영상으로 대중문화와 스포츠를 다룹니다. 아우어 시그널은 업무 범위와 난이도에 맞춰 견적을 산정하고, 운영사의 직접 수행과 전문 마케터·개발자 협업으로 납품까지 관리합니다.",
+      "연예Wa닷컴은 기사와 영상으로 대중문화와 스포츠를 다룹니다. 아우어 시그널은 기업의 브랜드 홍보와 디지털 서비스 개발을 지원합니다.",
     ],
     [
       "04", "AI 경영지원",
-      "자체 구축한 AI EXECUTIVE OFFICE에서 기술·전략·행정 분야의 의견을 모아 대표의 의사결정을 지원합니다.",
+      "자체 개발한 AI 통합 경영시스템인 AI EXECUTIVE OFFICE를 기술 개발, 사업 전략, 기업 행정 분야에 활용합니다.",
     ],
   ];
 
@@ -299,8 +299,7 @@ export default function IRPage() {
                 베리덕 검색 품질을 개선하고 홀로알다 라운지 기능을 확장하며, 1인 가구를 위한 생활 정보와 인물 인터뷰를 늘립니다.
               </p>
               <p className="mt-3 text-[15px] leading-8 text-black/55">
-                생활용품 브랜드와 유료 제휴를 추진하고 신규 광고주를 확보할 계획입니다.
-                캠페인별 성과와 수익성을 분석해 광고주에게 후속 계약을 제안합니다.
+                생활용품 브랜드와 유료 제휴를 추진하고, 베리덕·홀로알다·연예Wa닷컴에서 신규 광고주를 확보할 계획입니다.
               </p>
             </div>
             <div className="rounded-[30px] border border-[#12b76a]/20 bg-[#f1fbf5] p-7">

@@ -143,11 +143,10 @@ export default function SiteFooter() {
             <p>전남광주통합특별시 동구 백서로125번길 34-2 5층 아이27호</p>
           </div>
           <details>
-            <summary>계좌 및 물류 정보</summary>
+            <summary>입금 계좌 안내</summary>
             <p>예금주 아우어에이치엘디에스</p>
             <p>카카오뱅크 3333-31-2546318</p>
             <p>국민은행 773901-01-613735</p>
-            <p>물류 창고 소재지 계약 예정</p>
           </details>
         </div>
         <div className="closing-end">
